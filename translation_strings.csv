@@ -1,0 +1,1438 @@
+REFERENCE,JAPANESE,ENGLISH
+0049566D,ヘルプの表示,Show help
+00495C7D,お客さんの意見を聞きます,Listen to customer opinions
+0049603D,店員を雇用します,Hire staff
+0049647D,お店の規模を拡大します,Expand the store
+0049683D,ゲームの読込,Load game
+00496CFD,業界新聞を読みます,Read the trade newspaper
+0049712D,入荷している雑誌の在庫を表示します,Show magazines in stock
+0049788D,お店の利益推移グラフを表示します,Show the store profit graph
+00497C4D,雇用した店員を解雇します,Dismiss staff
+0049801D,店員の設定を行います。,Change staff settings
+004981E6,雇用している店員がいません,You have no employees
+004988DD,お店の利益を表示します。,Show store profits
+00498C9D,ゲームの保存,Save game
+0049906D,お店の宣伝を行います,Advertise the store
+0049985D,雑誌や書籍の入荷スケジュールを表示します,Show the delivery schedule for magazines and books
+00499C1D,お店を掃除します,Clean the store
+0049A2CD,時間の動きを止めます,Pause time
+0049A50D,書籍を入荷します。,Order books
+0049A94D,書籍の在庫を表示します,Show books in stock
+0049B0AD,書籍の売り数推移グラフを表示します,Show the book sales graph
+0049B46D,お店の耐震工事を行います,Earthquake-proof the store
+0049B8AD,入荷する雑誌を選択します,Choose which magazines to order
+0049C9F1,本屋物語,BookStory
+0049CD75,ゲームを新しく始めるか、データの読み込みをしてください。,Start a new game or load a saved game.
+0049E8FF,ゲームを終了しますか。,Quit the game?
+0049F024,今日は休業日です。,The bank is closed today.
+0049F0A4,銀行の営業時間は、午前9時から午後5時です。,The bank is open from 9 AM to 5 PM.
+004A13D4,現在、火災は起こっていません。,There is no fire right now.
+004A1479,消防車を呼びます。費用は50万円です。,"Call the fire brigade? It costs 500,000￥."
+004A199D,雇用している店員がいません,You have no employees
+004A2368,日曜日,Sun
+004A23A4,月曜日,Mon
+004A23DC,火曜日,Tue
+004A2418,水曜日,Wed
+004A2454,木曜日,Thu
+004A248D,金曜日,Fri
+004A24C6,土曜日,Sat
+004A251D,午後 , PM 
+004A2571,午前 , AM 
+004A25FB,資金,
+004A2625,円 , yen  
+004A2635,年 ,-
+004A2645,月 ,-
+004A2655,日 , 
+004A2665,時,:00
+004AE45E,雑誌が売れました ,Magazines sold: 
+004AE496,冊 +,", +"
+004AE531,円,￥
+004AEE52,書籍が売れました ,Books sold: 
+004AEE8A,冊 +,", +"
+004AEF25,円,￥
+004B1A59,ゲームを新しく始めるか、データの読み込みをしてください。,Start a new game or load a saved game.
+004B1C98,すべてのﾌｧｲﾙ (*.*)|*.*|本屋物語ファイル (*.bks)|*.bks|,All files (*.*)|*.*|BookStory files (*.bks)|*.bks|
+004B72DE,ファイル読み込みエラー,File load error
+004B7307,ファイルの読み込みエラーが発生しました。,The file could not be loaded.
+004B763C,すべてのﾌｧｲﾙ (*.*)|*.*|本屋物語ファイル (*.bks)|*.bks|,All files (*.*)|*.*|BookStory files (*.bks)|*.bks|
+004B7C9D,既存のﾌｧｲﾙを上書きしますか ?,Overwrite the existing file?
+004BB079,ファイルを閉じるときにエラーが発生しました。もう一度実行してください。,The file could not be closed properly. Please try again.
+004BCE8F,   どうも、みなさんこんにちは今回紹介する本屋は,"   Hello, everyone. This week's featured bookstore is "
+004BCEBB,です。,.
+004BCED4,この,
+004BCF05,の特徴は、なんと言っても本の種類が多いことでしょう。かなり貴重な本まで置いてあります。, stands out for its huge range of books. It even stocks quite rare ones.
+004BCF1E,この,
+004BCF4F,はぜひお勧めです。, is well worth a visit.
+004BCF6A,それでは、また次週。,See you next week.
+004BD136,   さあ今回紹介する本屋は,"   Now, this week's featured bookstore is "
+004BD167,です。,.
+004BD180,この,
+004BD1B1,は、レジの速度が非常に速いです。たくさん買ってもすぐ計算してくれます。, has very fast checkouts. Even a big pile of books is rung up in no time.
+004BD1D0,お客さんにも大好評です。,Customers love it too.
+004BD1EB,それでは、また次週。,See you next week.
+004BD37C,   さて今週紹介する本屋は,   This week we introduce a bookstore called 
+004BD3AD,です。,.
+004BD3F7,は、とにかくきれいです。ピカピカでお店にいても気持ちいい。," is spotlessly clean. It shines, and it is a pleasure to be there."
+004BD416,1週間に1度は清掃業をよんでいるそうです。,They have cleaners in once a week.
+004BD431,それでは、また次週。,See you next week.
+004BD5C2,   今回紹介する本屋は,   The bookstore we feature this time is 
+004BD5F3,です。,.
+004BD63D,は耐震度が非常に高く頑丈にできています。本を買っていても安心して買い物をできます。, is highly earthquake-resistant and solidly built. You can shop there with peace of mind.
+004BD65C,ただ、ちょっと店員の態度が悪いのが難点ですが・・・。,The one drawback is that the staff are a little rude...
+004BD677,では、また次週。,See you next week!
+004BD808,   今回紹介のお店は,   The store we feature this time is 
+004BD839,です。,.
+004BD852, この, 
+004BD883,は店員の接客態度がすばらしい、じつに親切だ。見つからない本があっても親切に教えてくれる。," has wonderful, truly kind staff. If you can't find a book, they gladly help you."
+004BD8A2,本の種類も多く言うこと無しです。,The range of books is great too. No complaints.
+004BD8BD,それでは、また次週。,See you next week.
+004BDA51,  最近本の万引きが増加している、という事が報告されている。,  Shoplifting is reported to be on the rise in bookstores.
+004BDA70, 万引きするのはおもに少年。万引きの多い店では防犯カメラなどを取り付け対策しているという。, Most shoplifters are youngsters. Badly hit stores are installing security cameras.
+004BDA8B,ぜひ、そういうことは気をつけてもらいたい。,Please be on your guard.
+004BDD01,燃える, on fire
+004BDD67,   先週末、,"   Last weekend, "
+004BDD98,が火災にあっていたことが判明した。, was found to have had a fire.
+004BDDB7,幸いなことに発見が早かったため、ボヤですんだ。原因は店員の吸っていたタバコと思われる。,Luckily it was noticed early and stayed small. An employee's cigarette is thought to be the cause.
+004BDDD0,なお、,"Also, "
+004BDE01,は火災保険に入っていたため保険が降りたという。, had fire insurance and received a payout.
+004BDFA2,に強盗, robbed
+004BE008,  先週,"  Last week, "
+004BE039,に強盗が来ていたことがわかった。幸い怪我人などはいなかったという。," was robbed. Luckily, nobody was hurt."
+004BE052,被害総額は500万円だという。今後、,"Losses total 5,000,000¥. From now on, "
+004BE083,は、防犯装置をつける計画だという。 , plans to install security devices. 
+004BE09C,なお、,"Also, "
+004BE0C9,は被害保険に入っていたため保険が降りたという。, had damage insurance and received a payout.
+004BE228,放火魔逮捕,Arsonist arrested
+004BE276,  最近、連続して本屋を放火していた犯人がついに逮捕された。,  The arsonist behind the recent series of bookstore fires has finally been arrested.
+004BE295,犯行の動機は「ムシャクシャしていた」ということらしい。調べによるとすくなくとも5つの犯行をおこなっている。,The motive was apparently 'I was in a bad mood'. Police say the culprit set at least 5 fires.
+004BE2B0,なお、犯人は火をつけようとしたところを店員に見つかったということだ。,The culprit was spotted by a store employee while trying to start another fire.
+004BE35E,脱税発覚,Tax evasion exposed
+004BE3A9,  なんと、,"  Shockingly, "
+004BE3DA,が脱税していたことが、判明した。, was found to have evaded taxes.
+004BE3F3, これにより、," As a result, "
+004BE424,は店長が交代し新しい店長になったという。, reportedly has a new manager.
+004BE43F,またお客さんの信用もがた落ちで、売り上げ減少も免れないものと思われる。,"Customers have lost trust in the store, and sales are bound to fall."
+004BE563,経営悪化か？,Business in trouble?
+004BE5DF,の経営が悪化していると、いう情報が入ってきた。, is reportedly in financial trouble.
+004BE5FE, 同店は数ヶ月前、店長が交代しその時から売り上げ減少を続けていたという。," The store changed managers a few months ago, and sales have been falling ever since."
+004BE617,今後、,"From now on, "
+004BE644,では、店長交代などの処置を行っていくという。, will reportedly take steps such as replacing the manager.
+004BE86B,備品設備賞獲得,Equipment Award won
+004BE88A,先日行われた、全日本本屋コンテストで、,"At the recent All-Japan Bookstore Contest, "
+004BE89A,が備品設備賞を獲得した。, won the Equipment Award.
+004BE8B9,には賞金150万円がおくられました。ぜひ、この次回もがんばってもらいたいものです," received 1,500,000¥ in prize money. We hope they do just as well next time."
+004BE8E1,では、また,See you next time
+004BE9D5,努力賞獲得,Effort Award won
+004BE9F4,先日行われた、全日本本屋コンテストで、,"At the recent All-Japan Bookstore Contest, "
+004BEA04,が努力賞を獲得した。, won the Effort Award.
+004BEA23,には賞金180万円がおくられました。ぜひ、この次回も努力しいい本屋にしてもらいたいものです," received 1,800,000¥ in prize money. We hope they keep working to be a great store."
+004BEA4B,では、また,See you next time
+004BEB3F,本売上賞,Book Sales Award
+004BEB5E,先日行われた、全日本本屋コンテストで、,"At the recent All-Japan Bookstore Contest, "
+004BEB6E,が本売上賞を獲得した。, won the Book Sales Award.
+004BEB8D,には賞金180万円がおくられました。ぜひ、この次回もたくさん本を売って欲しいです," received 1,800,000¥ in prize money. We hope they sell lots of books next time too."
+004BEBB4,では、また,See you next time
+004BECA7,清掃賞獲得,Cleanliness Award won
+004BECC6,先日行われた、全日本本屋コンテストで、,"At the recent All-Japan Bookstore Contest, "
+004BECD6,が清掃賞を獲得した。, won the Cleanliness Award.
+004BECF5,には賞金200万円がおくられました。ぜひ、このままきれいにしていってもらいたいものです," received 2,000,000¥ in prize money. We hope they keep the store this clean."
+004BED1D,では、また,See you next time
+004BEE18,に強盗, robbed
+004BEE3C,  先日,"  The other day, "
+004BEE4C,に強盗が来ていたことがわかった。幸い怪我人などはいなかったという。," was robbed. Luckily, nobody was hurt."
+004BEE6E,被害総額は,Losses total 
+004BEE8C,円という。今後、,"¥. From now on, "
+004BEE9C,は、防犯装置をつける計画だという。 , plans to install security devices. 
+004BEEC4,なお、,"Also, "
+004BEED4,は保険に入っていなかったため保険金がおりなかったという。," was not insured, so it received no payout."
+004BF04F,に強盗, robbed
+004BF073,  先日,"  The other day, "
+004BF083,に強盗が来ていたことがわかった。幸い怪我人などはいなかったという。," was robbed. Luckily, nobody was hurt."
+004BF0A5,被害総額は,Losses total 
+004BF0C3,円という。今後、,"¥. From now on, "
+004BF0D3,は、防犯装置をつける計画だという。 , plans to install security devices. 
+004BF0FA,なお、,"Also, "
+004BF10A,は被害保険に入っていたため保険金が降りたという。," had damage insurance, so it was paid out."
+004BF27F,に強盗, robbed
+004BF2A3,  先日,"  The other day, "
+004BF2B3,に強盗が来ていたことがわかった。幸い怪我人などはいなかったという。," was robbed. Luckily, nobody was hurt."
+004BF2D5,被害総額は,Losses total 
+004BF2F3,円という。今後、,"¥. From now on, "
+004BF303,は、防犯装置をつける計画だという。 , plans to install security devices. 
+004BF32B,なお、,"Also, "
+004BF33B,は被害保険に入っていたため保険金が降りたという。," had damage insurance, so it was paid out."
+004BF4B5,燃える, on fire
+004BF503,   先週末、,"   Last weekend, "
+004BF513,が火災にあっていたことが判明した。, was found to have had a fire.
+004BF535,火が起こらないようなところが燃えていたので、放火の可能性もあるのではないかという声がある。,"The fire started where no fire should start, so some suspect arson."
+004BF54B,なお、,"Also, "
+004BF55B,は火災保険に入っていたため保険が降りたという。, had fire insurance and received a payout.
+004BF576,火が起こらないようなところが燃えていたので、放火の可能性もあるのではないかという声がある。,"The fire started where no fire should start, so some suspect arson."
+004BF58C,残念ながら,"Unfortunately, "
+004BF59C,は火災保険に入っていなかったので保険はおりなかった。," had no fire insurance, so it received no payout."
+004BF7C2,   最近は、本屋が新しくできて、この業界も好調です。,"   New bookstores have been opening lately, and the industry is doing well."
+004BF7E1,また、ベストセラー小説も最近よく出ているので、売り上げも上昇傾向にある。,"Many bestselling novels have come out recently too, so sales are rising."
+004BF7FC,それでは、また次週。,See you next week.
+004BF8E2,   今週の「最近の業界」は筆者取材のためお休みさせていただきます。,   'Recent Industry News' is taking a break this week while the writer is out on a story.
+004BF95E,   今週はとくに変わった動きはありませんでした。,   Nothing much happened this week.
+004BF97D,自動販売機がある方が、お客さんがよろこぶというアンケートが、報告されています。,A survey reports that customers are happier when a store has vending machines.
+004BF998,ではまた次回。,See you next time.
+004BFA7F,   あるお店で本がきたない、という理由でお客さんが怒鳴り込んできたそうです。,"   At one store, a customer stormed in to complain that a book was dirty."
+004BFA9E,幸い、本の交換ということで問題はすんだそうです。,"Luckily, exchanging the book settled the matter."
+004BFAB9,みなさんもそういうことには気をつけましょう。,Let's all be careful about such things.
+004BFB9D,   最近、,"   Recently, "
+004BFBCE,が宅配便の受付サービスをはじめました。, started accepting parcels for delivery.
+004BFBED,お客さんには好評で、それにともない本の売り上げもうなぎのぼりだという。,"Customers like it, and book sales are soaring as well."
+004BFC08,他のお店もサービスを行ってみてはいかがですか。,Why not offer services at your store too?
+004C0029,お店の規模を拡大します。費用500万円,"Expand the store? It costs 5,000,000￥"
+004C013A,お店の規模を拡大します。費用1000万円,"Expand the store? It costs 10,000,000￥"
+004C0230,これ以上お店を拡大できません。,The store can't be expanded any further.
+004F1461,ガムが ,Gum sold: 
+004F146B,個売れました +,", +"
+004F147F,円,￥
+004F1608,まんじゅうが ,Steamed buns sold: 
+004F1612,個売れました +,", +"
+004F1626,円,￥
+004F17AE,"CD,ビデオが ",CDs and videos sold: 
+004F17B8,個売れました +,", +"
+004F17CC,円,￥
+004F4393,月間の少女マンガ雑誌,Monthly girls' manga magazine
+004F43DE,毎月 1日,1st monthly
+004F440D,月間 りぼーん,Monthly Ribbooon
+004F44EB,パソコン雑誌,Computer magazine
+004F4539,毎月 1日,1st monthly
+004F4568,パソコンマガジン,PC Magazine
+004F464A,パーソナルコンピュータ総合誌,General computer magazine
+004F4694,毎月 1日,1st monthly
+004F46C3,月間 HASCII,Monthly HASCII
+004F47A5,低価格なパソコン雑誌,Magazine on cheap computers
+004F47F3,毎月 1日,1st monthly
+004F4822,ぱそぱそ,PasoPaso
+004F4904,全世界の経済情報が掲載,Economic news from around the world
+004F494E,毎月 2日,2nd monthly
+004F497D,世界の経済,World Economy
+004F4A5B,600ページある月刊誌,Monthly magazine with 600 pages
+004F4AA9,毎月 3日,3rd monthly
+004F4AD8,月間 The辞書,Monthly The Dictionary
+004F4BBA,バイクやマウンテンバイクの情報誌,Motorcycles and mountain bikes
+004F4C08,毎月 3日,3rd monthly
+004F4C37,バイクマガジン,Bike Magazine
+004F4D19,格闘系の雑誌,Martial arts magazine
+004F4D64,毎月 3日,3rd monthly
+004F4D93,月間空手柔道,Monthly Karate & Judo
+004F4E75,若者を中心に売れている,Sells mainly to young people
+004F4EBF,毎月 4日,4th monthly
+004F4EEE,カラオケ一番,Karaoke No. 1
+004F4FC4,通信販売のカタログ,Catalog for mail order shopping
+004F501B,毎月 5日,5th monthly
+004F504A,通販カタログ,Mail Order Catalog
+004F5120,投資家必見の雑誌,A must-read for investors
+004F517A,毎月 6日,6th monthly
+004F51A9,株式特報,Stock News
+004F528B,30万部以上を誇るパソコン雑誌,"Computers, sells over 300,000"
+004F52D5,毎月 8日,8th monthly
+004F5304,テゥクウィーン,TechWeen
+004F53E6,パソコンゲーム誌,Computer game magazine
+004F5430,毎月 8日,8th monthly
+004F545F,ロギーン,Logeen
+004F5541,アニメ雑誌。結構売れている,Anime magazine. Sells quite well
+004F557B,毎月 8日,8th monthly
+004F55B6,アニメマスター,Anime Master
+004F5694,マニアックパソコン雑誌,Computer magazine for geeks
+004F56E2,毎月 10日,10th monthly
+004F5711,パソコンラボ,PC Lab
+004F57F3,主婦に好評の料理雑誌,"Cooking, loved by homemakers"
+004F583D,毎月 10日,10th monthly
+004F586C,今日のお料理,Today's Cooking
+004F594E,日本各地の温泉を詳しく紹介,Hot springs all over Japan in detail
+004F5998,毎月 11日,11th monthly
+004F59BE,じ・おんせん,The Hot Spring
+004F5AA9,映画の情報誌,Movie magazine
+004F5AF4,毎月 12日,12th monthly
+004F5B1A,映画info,Movie info
+004F5C01,釣り専門の情報誌,Magazine all about fishing
+004F5C4F,毎月 12日,12th monthly
+004F5C7E,釣り！,Fishing!
+004F5D60,ビジネスマン必見,A must for business people
+004F5DAE,毎月 12日,12th monthly
+004F5DDD,ビジネス,Business
+004F5EBF,プラモデルの情報誌,Plastic model magazine
+004F5F0D,毎月 14日,14th monthly
+004F5F3C,プラモデール,Plastic Models
+004F601E,科学情報雑誌,Science magazine
+004F606C,毎月 15日,15th monthly
+004F609B,アインシュタイン,Einstein
+004F617D,中年層を中心に売れている,Sells mainly to the middle-aged
+004F61C8,毎月 16日,16th monthly
+004F61F7,ゴルフマスター,Golf Master
+004F62D9,人気月間ゲーム雑誌,Popular monthly game magazine
+004F6327,毎月 18日,18th monthly
+004F6356,月間サッタン,Monthly Sattan
+004F6438,人気ミュージシャンの楽譜を掲載,Sheet music by popular musicians
+004F6482,毎月 18日,18th monthly
+004F64B1,ミュージックMMM,Music MMM
+004F6593,謎？？,A mystery??
+004F65DD,毎月 18日,18th monthly
+004F660C,つかだマガジン,Tsukada Magazine
+004F66EE,クルマやバイク関係の雑誌,Magazine on cars and motorcycles
+004F673C,毎月 20日,20th monthly
+004F676B,クルマ野郎 R,Car Guys R
+004F684D,若者に人気なファッション雑誌,"Fashion, popular with the young"
+004F6897,毎月 20日,20th monthly
+004F68C6,ふぁっしょん,Fasshon
+004F69A8,人気漫画を多数連載する雑誌,Many popular manga series
+004F69F6,毎月 20日,20th monthly
+004F6A25,こ～みっく,Coomic
+004F6B07,冬以外はあまり売れない,Hardly sells except in winter
+004F6B51,毎月 21日,21st monthly
+004F6B80,スキースノボー,Ski & Snowbo
+004F6C62,プログラミング情報誌,Programming magazine
+004F6CB0,毎月 21日,21st monthly
+004F6CDF,プログラミンgoo,Programmingoo
+004F6DC1,全国の鉄道や列車など,Railways and trains across the country
+004F6E0F,毎月 22日,22nd monthly
+004F6E3E,鉄道スペシャル,Railway Special
+004F6F20,小説などが掲載されている雑誌,Magazine with novels and stories
+004F6F6E,毎月 22日,22nd monthly
+004F6F9D,すてきな文集,Lovely Stories
+004F707F,プラモデルなどの情報,News on plastic models and more
+004F70CD,毎月 24日,24th monthly
+004F70FC,ホビー王国,Hobby Kingdom
+004F71DE,様々なオーディション情報誌,News on all kinds of auditions
+004F7228,毎月 24日,24th monthly
+004F7257,オ～ディション,Auuudition
+004F7335,建築雑誌,Architecture magazine
+004F737F,毎月 25日,25th monthly
+004F73AE,建築バーバ,Architecture Baba
+004F7490,映画や俳優関係の雑誌,Magazine on movies and actors
+004F74DE,毎月 25日,25th monthly
+004F750D,すてきなムービー,Lovely Movies
+004F75E3,月間マンガ雑誌,Monthly manga magazine
+004F763D,毎月 26日,26th monthly
+004F766C,月間 アース,Monthly Earth
+004F774E,子供たちに超人気な漫画雑誌,Manga magazine kids are crazy about
+004F779C,毎月 26日,26th monthly
+004F77CB,コロンコロンコミック,Colon Colon Comic
+004F78AD,F1雑誌、発行部数がきわめて少ない,F1 magazine with a tiny print run
+004F78F7,毎月 28日,28th monthly
+004F7926,F1野郎,F1 Guys
+004F7A08,子供向けの天文学雑誌,Astronomy magazine for children
+004F7A56,毎月 28日,28th monthly
+004F7A85,宇宙の神秘,Wonders of Space
+004F7B67,発行部数はきわめて少ない,Has a tiny print run
+004F7BA9,"毎月 1,15日",1st and 15th
+004F7BE4,世界の芸術品,Art of the World
+004F7CC6,結構発行部数の多い雑誌,Magazine with a fairly large print run
+004F7D14,"毎月 1,15日",1st and 15th
+004F7D43,車マガジン,Car Magazine
+004F7E25,ものすごい情報量の競馬雑誌,"Horse racing, packed with data"
+004F7E73,"毎月 1,15日",1st and 15th
+004F7EA2,すばらしい競馬,Wonderful Horse Racing
+004F7F84,毎号おいしい料理を紹介している,Tasty recipes in every issue
+004F7FCE,"毎月 1,15日",1st and 15th
+004F7FF4,美味なお料理,Delicious Cooking
+004F80DF,超人気マンガ雑誌,Super popular manga magazine
+004F812D,毎週月曜日,Every Monday
+004F815C,週間 少年ジャップ,Weekly Shonen Jap
+004F823E,最近人気の個人情報誌,Recently popular classifieds magazine
+004F8288,毎週月曜日,Every Monday
+004F82B7,個人情報スーパー,Classifieds Super
+004F8395,PHSの電波状態が載っている,PHS phone signal conditions
+004F83E0,毎週月曜日,Every Monday
+004F840F,PHS電波情報,PHS Signal News
+004F84F1,写真週刊誌,Weekly photo magazine
+004F853F,毎週月曜日,Every Monday
+004F856E,週間写真自身,Weekly Photo Itself
+004F8650,音楽CDのランキングなど,Music CD rankings and more
+004F869E,毎週火曜日,Every Tuesday
+004F86CD,オレコン,Orecon
+004F87AF,毎週のテレビ番組が載っている,Weekly TV listings
+004F87FD,毎週火曜日,Every Tuesday
+004F882C,TV野郎,TV Guys
+004F890A,人気ゲーム雑誌,Popular game magazine
+004F8958,毎週火曜日,Every Tuesday
+004F8987,ファミゲー通信,Famigame News
+004F8A69,芸能情報誌,Showbiz magazine
+004F8AB3,毎週水曜日,Every Wednesday
+004F8AE2,芸能世界,Showbiz World
+004F8BC0,将棋専門詩、発行部数は少ない,Shogi magazine with a small print run
+004F8C0A,毎週水曜日,Every Wednesday
+004F8C39,Oh!将棋,Oh! Shogi
+004F8D1B,プロレス専門詩,Pro wrestling magazine
+004F8D69,毎週水曜日,Every Wednesday
+004F8D98,Oh!プロレス,Oh! Pro Wrestling
+004F8E76,大人気マンガ雑誌,Hugely popular manga magazine
+004F8EC4,毎週水曜日,Every Wednesday
+004F8EF3,週間 ヨンデー,Weekly Yondee
+004F8FD5,人気マンガ雑誌,Popular manga magazine
+004F9023,毎週水曜日,Every Wednesday
+004F9052,週間 マジンガ,Weekly Mazinga
+004F9130,発行部数が多い、写真週刊誌,"Weekly photo magazine, large print run"
+004F917A,毎週水曜日,Every Wednesday
+004F91A9,アーカス,Arcus
+004F9287,人気マンガ雑誌,Popular manga magazine
+004F92D1,毎週金曜日,Every Friday
+004F9300,週間 チャンポン,Weekly Champon
+004F93E2,馬の状態や予想などが掲載,"Horse condition, tips and more"
+004F9430,毎週金曜日,Every Friday
+004F945F,競馬マガジン,Horse Racing Magazine
+004F953D,政治関係が載っている雑誌,Magazine on politics
+004F958B,毎週土曜日,Every Saturday
+004F95BA,政治スパーク,Politics Spark
+004F96A8,解説書,Guide
+004F96C6,原子力の解説書,Guide to nuclear power
+004F96F5,原子立国,Atomic Nation
+004F97C6,解説書,Guide
+004F97E4,原子力の解説書,Guide to nuclear power
+004F9813,新・原子立国,New Atomic Nation
+004F98E0,解説書,Guide
+004F98FE,科学書、学校の先生などが買う,Science book bought by teachers
+004F992D,超・相対性理論,Super Theory of Relativity
+004F99FB,地図,Map
+004F9A19,渋滞のときに便利な本,Handy when stuck in traffic
+004F9A48,渋滞抜け道マップ,Traffic Jam Shortcut Map
+004F9B15,専門書,Specialist
+004F9B33,センスのないファッションの本,Fashion book with no taste
+004F9B62,若者のファッション,Fashion for the Young
+004F9C33,専門書,Specialist
+004F9C51,かなり大ヒットしている本,Quite a big hit
+004F9C80,ゲームの作り方,How to Make Games
+004F9D4D,小説,Novel
+004F9D6B,人気小説家の小説,Novel by a popular author
+004F9D9A,探偵殺人事件,Detective Murder Case
+004F9E68,専門書,Specialist
+004F9E86,世界の馬が載っている,Horses from around the world
+004F9EB5,馬,Horses
+004F9F86,小説,Novel
+004F9FA4,同名映画の小説版,Novel version of the movie
+004F9FD3,刑事コロンブス,Detective Columbus
+004FA0A4,小説,Novel
+004FA0C2,人気小説家の最新作,Latest work by a popular author
+004FA0F1,だいふく殺人事件,The Daifuku Murder Case
+004FA1BE,専門書,Specialist
+004FA1DC,芸能人5000人の情報,Facts on 5000 celebrities
+004FA20B,芸能人5000,5000 Celebrities
+004FA2DC,専門書,Specialist
+004FA2FA,高い年齢層に人気がある,Popular with older readers
+004FA329,インターネット入門,Internet for Beginners
+004FA3FA,謎,Mystery
+004FA40C,謎,Mystery
+004FA514,入門書,Beginners
+004FA532,3D CGの入門書、結構人気,"Beginner's 3D CG book, fairly popular"
+004FA561,3D CG制作入門,Intro to 3D CG
+004FA62F,専門書,Specialist
+004FA64D,株式についての入門書,Beginner's book on stocks
+004FA67C,株-入門編,Stocks - Beginner
+004FA74D,専門書,Specialist
+004FA76B,かなりくわしい株式専門書,Very detailed book on stocks
+004FA79A,株-上級編,Stocks - Advanced
+004FA863,一般,General
+004FA881,人気芸能人のエッセイ,Essays by a popular celebrity
+004FA8B0,すてきな日本,Wonderful Japan
+004FA979,一般,General
+004FA997,世界各地の写真など,Photos from around the world
+004FA9C6,世界で車窓から,World from a Train Window
+004FAA97,専門書,Specialist
+004FAAB5,山登りのための専門書,Specialist book on mountain climbing
+004FAAE4,ワンダーフォーゲル,Wandervogel
+004FABB5,入門書,Beginners
+004FABD3,やさしい算数入門,Easy introduction to arithmetic
+004FAC02,高校算数入門,High School Arithmetic
+004FACCF,参考書,Study aid
+004FACED,中学生用の社会家参考書,Junior high social studies study aid
+004FAD1C,中学1年社会,7th Grade Social Studies
+004FADE9,参考書,Study aid
+004FAE07,中学生用の社会家参考書,Junior high social studies study aid
+004FAE36,中学2年社会,8th Grade Social Studies
+004FAF03,参考書,Study aid
+004FAF21,中学生用の社会家参考書,Junior high social studies study aid
+004FAF50,中学3年社会,9th Grade Social Studies
+004FB01D,参考書,Study aid
+004FB02F,中学生用の国語参考書,Junior high Japanese study aid
+004FB06A,中学1年国語,7th Grade Japanese
+004FB137,参考書,Study aid
+004FB155,中学生用の国語参考書,Junior high Japanese study aid
+004FB184,中学2年国語,8th Grade Japanese
+004FB251,参考書,Study aid
+004FB26F,中学生用の国語参考書,Junior high Japanese study aid
+004FB29E,中学3年国語,9th Grade Japanese
+004FB36C,小説,Novel
+004FB38A,あまり売れない小説,Novel that doesn't sell much
+004FB3B9,ワトソン刑事の殺人,Inspector Watson's Murder
+004FB486,一般,General
+004FB4A4,H君の物語,The story of H
+004FB4D3,とある少年H,A Boy Called H
+004FB598,一般,General
+004FB5C2,K君の物語,The story of K
+004FB5F1,とある少年K,A Boy Called K
+004FB6BE,入門書,Beginners
+004FB6DC,子どもに人気,Popular with children
+004FB702,あやとり入門,Cat's Cradle for Beginners
+004FB7DC,専門書,Specialist
+004FB7FA,内容が充実している,Full of useful content
+004FB829,ペットの飼い方,How to Keep Pets
+004FB8F6,情報書,Info book
+004FB914,ゲームセンターの情報誌,Guide to game arcades
+004FB943,ゲーセン大統領,Arcade President
+004FBA10,入門誌,Intro
+004FBA2E,オールカラーの盆栽入門誌,Full-color beginner's bonsai book
+004FBA5D,盆栽入門,Bonsai for Beginners
+004FBB2E,情報書,Info book
+004FBB4C,主婦に人気の料理の本,Cookbook popular with homemakers
+004FBB7B,すてきなレシピ,Lovely Recipes
+004FBC4C,専門書,Specialist
+004FBC6A,サラリーマン中心によく売れてる,"Sells well, mainly to office workers"
+004FBC99,不景気を好景気に,Turning Bust into Boom
+004FBD6A,専門書,Specialist
+004FBD88,サラリーマン中心によく売れてる,"Sells well, mainly to office workers"
+004FBDB7,好景気が不景気に,Turning Boom into Bust
+004FBE85,情報書,Info book
+004FBEA3,人気映画監督が書いた注目の本,Hot book by a popular film director
+004FBED2,映画のすべて,All About Movies
+004FBFA3,情報書,Info book
+004FBFC1,京都周辺の観光地など紹介,Sights in and around Kyoto
+004FBFF0,京都へ行こう,Let's Go to Kyoto
+004FC0C1,情報書,Info book
+004FC0DF,日本各地の名所を紹介,Famous places across Japan
+004FC10E,美しき日本,Beautiful Japan
+004FC1D3,情報書,Info book
+004FC1FD,お笑いのすべて,All about comedy
+004FC22C,お笑いがちょん,Comedy Gachon
+004FC2FA,マンガ,Manga
+004FC318,アメリカの漫画の日本語版,Japanese edition of a US comic
+004FC33E,アメコミX,AmeComi X
+004FC414,専門書,Specialist
+004FC432,ヨーヨーの技が50個載っている,50 yo-yo tricks
+004FC461,ヨーヨー50,YoYo 50
+004FC52F,マンガ,Manga
+004FC54D,よく売れている漫画・・,A manga that sells well...
+004FC57C,鉄腕アルフ,Mighty Alf
+004FC646,マンガ,Manga
+004FC664,さっぱり売れてない漫画・・,A manga that doesn't sell at all...
+004FC693,売れる漫画!,Manga That Sells!
+004FC75D,マンガ,Manga
+004FC77B,アニメ化もした人気漫画,"Popular manga, also made into an anime"
+004FC7AA,バーバ伝説 1巻,Legend of Baba 1
+004FC874,マンガ,Manga
+004FC886,アニメ化もした人気漫画,"Popular manga, also made into an anime"
+004FC8C1,バーバ伝説 2巻,Legend of Baba 2
+004FC98B,マンガ,Manga
+004FC9A9,アニメ化もした人気漫画,"Popular manga, also made into an anime"
+004FC9D8,バーバ伝説 3巻,Legend of Baba 3
+004FCAA6,マンガ,Manga
+004FCAC4,超人気漫画,Super popular manga
+004FCAF3,探偵捜査官  1巻,Detective Agent 1
+004FCBC1,マンガ,Manga
+004FCBDF,超人気漫画,Super popular manga
+004FCC0E,探偵捜査官  3巻,Detective Agent 3
+004FCCDC,マンガ,Manga
+004FCCFA,超人気漫画,Super popular manga
+004FCD29,探偵捜査官  2巻,Detective Agent 2
+004FCDF3,マンガ,Manga
+004FCE11,恐い漫画,Scary manga
+004FCE40,アフターゾーン 3巻,After Zone 3
+004FCF0A,マンガ,Manga
+004FCF28,恐い漫画,Scary manga
+004FCF57,アフターゾーン 2巻,After Zone 2
+004FD021,マンガ,Manga
+004FD03F,恐い漫画,Scary manga
+004FD06E,アフターゾーン 1巻,After Zone 1
+004FD13C,マンガ,Manga
+004FD15A,超人気漫画,Super popular manga
+004FD189,ドラゴンバーバ 1巻,Dragon Baba 1
+004FD257,マンガ,Manga
+004FD275,超人気漫画,Super popular manga
+004FD2A4,ドラゴンバーバ 2巻,Dragon Baba 2
+004FD36E,マンガ,Manga
+004FD38C,人気の全くないマンガ,Completely unpopular manga
+004FD3BB,ボナンザ 1巻,Bonanza 1
+004FD485,マンガ,Manga
+004FD4A3,人気の全くないマンガ,Completely unpopular manga
+004FD4D2,ボナンザ 2巻,Bonanza 2
+004FD59C,マンガ,Manga
+004FD5BA,人気の全くないマンガ,Completely unpopular manga
+004FD5E9,ボナンザ 3巻,Bonanza 3
+004FD6B7,辞典,Lexicon
+004FD6D5,1000ページ以上ある辞書・・・,Dictionary with over 1000 pages...
+004FD704,超大辞典 第1巻,Mega Dictionary Vol. 1
+004FD7D2,辞典,Lexicon
+004FD7F0,1000ページ以上ある辞書・・・,Dictionary with over 1000 pages...
+004FD81F,超大辞典 第2巻,Mega Dictionary Vol. 2
+004FD8ED,辞典,Lexicon
+004FD90B,900ページ以上ある辞書・・・,Dictionary with over 900 pages...
+004FD93A,超大辞典 第3巻,Mega Dictionary Vol. 3
+004FDA07,一般,General
+004FDA25,K君の物語,The story of K
+004FDA54,古語辞典,Classical Japanese Dictionary
+004FDB15,一般,General
+004FDB3F,K君の物語,The story of K
+004FDB6E,国語辞典,Japanese Dictionary
+004FDC3B,一般,General
+004FDC59,K君の物語,The story of K
+004FDC88,英和辞典,English-Japanese Dictionary
+004FDD55,一般,General
+004FDD73,K君の物語,The story of K
+004FDDA2,和英辞典,Japanese-English Dictionary
+004FDE6F,入門書,Beginners
+004FDE8D,有名芸術家監修の本,Supervised by a famous artist
+004FDEBC,油絵の書き方！,How to Paint in Oils!
+004FDF8A,専門書,Specialist
+004FDFA8,非常に難しい本,Very difficult book
+004FDFD7,半導体入門,Intro to Semiconductors
+004FE0A8,ゲーム,Games
+004FE0C6,ゲームの攻略本、子どもに人気,"Game guide, popular with children"
+004FE0F5,ゲーム攻略 その1,Game Guide Part 1
+004FE1C6,ゲーム,Games
+004FE1E4,ゲームの攻略本、子どもに人気,"Game guide, popular with children"
+004FE213,ゲーム攻略 その2,Game Guide Part 2
+004FE2E4,ゲーム,Games
+004FE302,ゲームの攻略本、子どもに人気,"Game guide, popular with children"
+004FE331,ゲーム攻略 その3,Game Guide Part 3
+004FE402,ゲーム,Games
+004FE420,ゲームのウラワザ、子どもに人気,"Game cheats, popular with children"
+004FE44F,ゲーム裏技全集,All Game Cheats
+004FE520,入門書,Beginners
+004FE53E,パソコン入門本,Beginner's computer book
+004FE56D,Superパソコン入門,Super PC for Beginners
+004FE63E,入門書,Beginners
+004FE65C,パソコン入門本,Beginner's computer book
+004FE68B,これでﾊﾟｿｺﾝ入門,Get Started with PCs
+004FE758,入門書,Beginners
+004FE76A,将棋入門本,Beginner's shogi book
+004FE7A5,Super将棋入門,Super Shogi for Beginners
+004FE872,入門書,Beginners
+004FE890,チェス入門本,Beginner's chess book
+004FE8BF,Superチェス入門,Super Chess for Beginners
+004FE990,パソコン,Computers
+004FE9AE,パソコン間係,About computers
+004FE9DD,戦えプログラマー上,"Fight, Programmer! Vol. 1"
+004FEAAE,パソコン,Computers
+004FEACC,パソコン間係,About computers
+004FEAFB,戦えプログラマー下,"Fight, Programmer! Vol. 2"
+004FEBCC,パソコン,Computers
+004FEBEA,ハッカー関係の本,Book about hackers
+004FEC19,スーパーハッカー,Super Hacker
+004FECEA,パソコン,Computers
+004FED08,パソコンの組み立て方,How to build a computer
+004FED37,パソコン組み立て,Build Your Own PC
+004FEE05,辞書,Dictionary
+004FEE23,英和辞典,English-Japanese Dictionary
+004FEE52,MK-英和辞典,MK English-Japanese Dict.
+004FEF20,辞書,Dictionary
+004FEF3E,和英辞典,Japanese-English Dictionary
+004FEF6D,MK-和英辞典,MK Japanese-English Dict.
+004FF03B,辞書,Dictionary
+004FF059,和仏辞典,Japanese-French Dictionary
+004FF088,MK-和仏辞典,MK Japanese-French Dict.
+004FF156,辞書,Dictionary
+004FF174,売れないSF小説,Sci-fi novel that doesn't sell
+004FF1A3,地球を救え!,Save the Earth!
+004FF271,小説,Novel
+004FF28F,さっぱり売れない小説,Novel that doesn't sell at all
+004FF2BE,それいけ山根君,"Go for It, Yamane"
+004FF380,小説,Novel
+004FF3AA,よく売れている小説,Novel that sells well
+004FF3D9,銀河の平和,Peace in the Galaxy
+004FF4AA,小説,Novel
+004FF4C8,超大人気小説,Super popular novel
+004FF4EE,目覚し時計誘拐,Alarm Clock Kidnapping
+004FF5C4,小説,Novel
+004FF5E2,テレビドラマ化もされている,Also made into a TV drama
+004FF611,いけ！探偵山田君,Go! Detective Yamada
+004FF6E2,小説,Novel
+004FF700,有名小説家のデビュー作,Debut work of a famous author
+004FF72F,巨大タコ襲来,Attack of the Giant Octopus
+004FF800,小説,Novel
+004FF81E,世界的に有名な小説,World-famous novel
+004FF84D,スパイ大実験,The Great Spy Experiment
+004FF91A,専門書,Specialist
+004FF938,超ベストセラーな専門書,Best-selling specialist book
+004FF967,会社成功の秘訣,Secrets of Business Success
+004FFA34,小説,Novel
+004FFA52,3流小説家の自信作,A third-rate author's proud work
+004FFA81,電脳戦士山根君,Cyber Warrior Yamane
+004FFB52,専門書,Specialist
+004FFB70,学校などに入荷もされている,Also bought by schools
+004FFB9F,恐竜のすべて,All About Dinosaurs
+004FFC70,絵本,Picture book
+004FFC8E,学校などによく入荷される,Often bought by schools
+004FFCBD,豆腐のできるまで,How Tofu Is Made
+004FFD8E,絵本,Picture book
+004FFDAC,学校などによく入荷される,Often bought by schools
+004FFDDB,醤油のできるまで,How Soy Sauce Is Made
+004FFE99,お店の店員です,Works at the store
+004FFF53,お店の店員です,Works at the store
+00500009,お店の店員です,Works at the store
+005000C3,お店の店員です,Works at the store
+0050017D,お店の店員です,Works at the store
+00500233,掃除の人です,The cleaner
+0050024F,宮下 哲夫,Tetsuo Miyashita
+005002ED,コンピューター関連,Computer-related
+00500312,毛利 端無,Hanashi Mori
+0050039A,ファッション関係,Fashion-related
+005003C8,青山 正吾,Shogo Aoyama
+0050045A,マージャン,Mahjong
+0050047F,黒羽 基勤,Kikin Kuroba
+00500514,音楽雑誌,Music magazine
+00500539,音楽 好子,Yoshiko Ongaku
+005005CE,写真週刊誌,Weekly photo magazine
+005005F3,石川 春子,Haruko Ishikawa
+00500688,絵本,Picture book
+005006AD,中森 恵美,Emi Nakamori
+00500742,参考書,Study aid
+00500767,堂本 愛,Ai Domoto
+005007FC,参考書,Study aid
+00500821,島村 智子,Tomoko Shimamura
+005008B6,歴史書,History book
+005008D2,お菊,Okiku
+00500970,マンガ,Manga
+00500995,山川 紀子,Noriko Yamakawa
+00500A21,歴史書,History book
+00500A4F,山下 菊蔵,Kikuzo Yamashita
+00500AE4,麻雀関係,Mahjong-related
+00500B09,関 忍,Shinobu Seki
+00500B9B,囲碁の本,Go book
+00500BC0,高倉 健三,Kenzo Takakura
+00500C52,探偵,Detective
+00500C77,宮村 小次郎,Kojiro Miyamura
+00500D09,テニスの本,Tennis book
+00500D2E,山根 一美,Kazumi Yamane
+00500DC0,漫画,Comics
+00500DE5,山田 輝男,Teruo Yamada
+00500E7A,パソコン関係,PC-related
+00500E9F,麻生 敬一,Keiichi Aso
+00500F34,ファッション誌,Fashion magazine
+00500F59,中川 官幣,Kanpei Nakagawa
+00500FEE,アニメ,Anime
+00501013,関根 孟,Tsutomu Sekine
+005010A8,アニメ,Anime
+005010CD,小島 伸介,Shinsuke Kojima
+00501145,本がすきなのでぜひ雇ってください。,"I like books, so please hire me."
+005011A8,大阪 大河,Taiga Osaka
+0050123C,推理ものの本が好きです。,I like mystery books.
+0050129F,宇徳 真一,Shinichi Utoku
+00501327,レジさばきが得意です。,I'm good at the register.
+00501396,海里 慎二,Shinji Kairi
+0050142A,１秒間に１６連射できます。,I can press a button 16 times a second.
+00501487,常川 豊,Yutaka Tsunekawa
+0050151B,ノーコメント。,No comment.
+00501578,三田村 有美,Yumi Mitamura
+0050160C,マンガが好きです。,I like manga.
+0050166F,山中 真木,Maki Yamanaka
+00501703,遊びたいお金がほしいから、雇って！,"I want money for fun, so hire me!"
+00501766,秋本 春男,Haruo Akimoto
+005017FA,やとってちょーらい,"Gimme a job, pleeease"
+0050185A,布川 光夫,Mitsuo Nunokawa
+005018EE,本が大好きです。,I love books.
+00501951,赤座 稔明,Toshiaki Akaza
+005019E5,マンガがとても好きです。,I really like manga.
+00501A48,木村 允一,Masakazu Kimura
+00501ADC,昔、出版社にいました。,I used to work for a publisher.
+00501B3F,倉又 進,Susumu Kuramata
+00501BD3,高校生です、お金がほしいので雇ってください。,I'm in high school and need money. Please hire me.
+00501C36,小田 信義,Nobuyoshi Oda
+00501CCA,本が大好きなのでぜひ雇っておいてください。,"I love books, so please do hire me."
+00501D2D,青山 甲斐,Kai Aoyama
+00501DC1,面白そうなので、雇って！,"Looks like fun, so hire me!"
+00501E24,端島 源郎,Genro Hashima
+00501EB8,脱サラしました。,I quit my office job.
+00501F1B,相田 哲,Tetsu Aida
+00501FAF,OS作っていました。,I used to build an OS.
+00502012,デーブ カ卜ラー,Dave Cutolar
+005020A6,某有名大学を出ました。,I graduated from a famous university.
+00502106,西野 和彦,Kazuhiko Nishino
+0050219A,巨大企業の会長をしてました。,I was chairman of a giant company.
+005021FD,ビルゲイシ,Bill Geishi
+00502291,お金・・。。,Money...
+005022F4,草薙 貴文,Takafumi Kusanagi
+0050237C,１秒間に２０連射できます・｡ ,I can press a button 20 times a second.
+005023EB,黒柳 哲郎,Tetsuro Kuroyanagi
+0050247F,今、借金返済のために働いています。,I'm working to pay off my debts.
+005024E2,毛利 元為,Mototame Mori
+00502576,・・・・・,.....
+005025D9,五所川原 五郎,Goro Goshogawara
+0050266D,小説が好きです。雇ってください。,I like novels. Please hire me.
+005026CD,高橋 恵美,Emi Takahashi
+00502761,レジ打ち込みが得意です。,I'm good at working the register.
+005027C1,燈崎 加奈,Kana Tosaki
+00502855,初めてアルバイトをやります。,This will be my first part-time job.
+005028B2,佐久間 華子,Hanako Sakuma
+00502946,パソコンが好きです。,I like computers.
+005029A6,山田 祥平,Shohei Yamada
+00502A2E,パソコンが好きです。,I like computers.
+00502A9D,金田一 青子,Aoko Kindaichi
+00502B31,元捜査官でした,I used to be an investigator
+00502B94,山寺 冴子,Saeko Yamadera
+00502C28,ぜひ、働かせてください。,Please let me work here.
+00502C8B,沖野 瑶子,Yoko Okino
+00502D1F,このお店にぜひ入りたいです。,I'd love to join this store.
+00502D82,高橋 耳子,Mimiko Takahashi
+00502E16,まじめに働きますです。,"I will work very hard, sir."
+00502E6D,岩田 景子,Keiko Iwata
+00502F0A,そろばん一級です。,I have a first-grade abacus certificate.
+00502F6D,徳永 利香,Rika Tokunaga
+00503001,12ケタまで暗算することができます。,I can do mental arithmetic up to 12 digits.
+00503064,宮村 有香,Yuka Miyamura
+005030F8,働かせておくれ。,Lemme work here.
+0050315B,光原 伸一,Shinichi Mitsuhara
+005031EF,ぜひ、このお店に入りたい,I really want to join this store
+0050324F,川島 山笥,Sanji Kawashima
+005032E3,本屋の平和は・・・,The peace of bookstores is...
+00503346,緒方 恵男,Yoshio Ogata
+005033DA,昔から、本屋で働いてみたかった。,I've always wanted to work in a bookstore.
+0050343D,松永 秀寿,Hidetoshi Matsunaga
+005034D1,もうちょっと、給料あげてほしい。,I'd like a slightly higher wage.
+00503534,織田 信夫,Nobuo Oda
+005035C8,昔、他の本屋で働いていました。,I used to work at another bookstore.
+0050362B,根岸 雅紀,Masanori Negishi
+005036BF,会社が倒産してしまった・・・,My company went bankrupt...
+00503722,旗本 夏枝,Natsue Hatamoto
+00503814,黒目書房,Kurome Books
+00503913,山本書店,Yamamoto Books
+00503A0E,青山書房,Aoyama Books
+00503B0D,ﾌﾞｯｸｾﾝﾀｰ村山,Murayama Book Center
+00503C09,宮本書房,Miyamoto Books
+00503D08,ブックスター☆,Book Star
+00503E0A,頑固ブック,Stubborn Books
+00503F0C,山田本屋,Yamada Bookstore
+0050400E,所沢書店,Tokorozawa Books
+00504110,お大臣書房,Odaijin Books
+00504212,ブックス村山,Books Murayama
+00504314,本の宮下,Miyashita's Books
+00504416,都築の本屋,Tsuzuki Bookstore
+00504515,デジタル書店,Digital Books
+005045C3,ソロバン,Abacus
+005045DE,かなり遅い,Very slow
+0050465F,電卓。太陽電池を使っている。,Solar-powered calculator.
+0050467A,遅い,Slow
+005046F7,古いレジ。,Old register.
+00504712,ちょっと遅い,Fairly slow
+00504797,普通のレジ。,Normal register.
+005047B2,普通,Normal
+00504837,液晶表示。かなり高性能,LCD display. Very powerful
+00504852,かなり速い,Very fast
+005048D7,小型ワークステーション,Small workstation
+005048F2,超高速,Super fast
+0050496A,ふつうの本棚,Normal bookshelf
+00504A0E,ちょっと多く入る本棚,Bookshelf that holds a few more books
+00504AB5,木製の本棚、可動式になっている,Wooden bookshelf with movable shelves
+00504B58,けっこう本が多く入る本棚,Bookshelf that holds quite a lot
+00504BFB,多く本が入る本棚,Bookshelf that holds a lot
+00504CA1,すごいたくさんはいる本棚,Bookshelf that holds a huge amount
+00504D4B,自動販売機,Vending machine
+00504DF2,UFOキャッチャー,UFO Catcher
+00504E99,その場で撮った写真をすぐシールにできる,Prints your photo as stickers on the spot
+00504F53,ガムやアメなどを売っている,"Sells gum, candy and so on"
+00504F6E,ガム売り,Gum stand
+00505011,あんまんやにくまんなど,"Buns with bean paste, meat and so on"
+0050502C,まんじゅう,Steamed buns
+005050CB,有名芸術家制作の芸術作品,Work of art by a famous artist
+005050E6,店長の銅像,Statue of the manager
+00505189,人気ミュージシャンのライブビデオなど,Live videos of popular musicians
+005051A4,CDやビデオ,CDs and videos
+00506B8E,創刊号,First issue
+00506FB7,万,
+00507062,万,
+005070FF,万,
+0050719C,万,
+005072D9,億,
+005072E3,万,
+0050741D,億,
+00507427,万,
+0050756B,億,
+00507575,万,
+005076B9,億,
+005076C3,万,
+0050783A,兆,
+0050784A,億,
+0050785A,万,
+00507A13,兆,
+00507A23,億,
+00507A33,万,
+00507D09,万,
+00507DB4,万,
+00507E51,万,
+00507EEE,万,
+0050802B,億,
+00508035,万,
+0050816F,億,
+00508179,万,
+005082BF,億,
+005082C9,万,
+0050840F,億,
+00508419,万,
+00508592,兆,
+005085A2,億,
+005085B2,万,
+0050876D,兆,
+0050877D,億,
+0050878D,万,
+0050895B,兆,
+00508965,億,
+0050896F,万,
+00508C40,店員が一人もいません。,There are no employees.
+00508FB7,雇用できる人がいません     ,There is nobody to hire
+005090B4,            雇用できる人は2人までなので、,You can have at most 2 employees.
+005090BE,雇用したい場合は店員を解雇してからにしてください,"To hire someone, dismiss an employee first"
+005091F3,        現在雇用できる人は1人までなので、,You can currently have only 1 employee.
+005091FD,雇用したい場合は店員を解雇してからにしてください,"To hire someone, dismiss an employee first"
+005093F6,現在閉店中です、閉店中営業中に掃除をしてください,The store is closed. Please clean during opening hours
+00509535,現在、清掃中です。,Cleaning is in progress.
+005098E5,現在書籍の在庫はありません。,There are no books in stock.
+0050A0CB,現在入荷している雑誌はありません。,There are no magazines in stock.
+0050CBC0,給料が、少ない。もっと多くしてほしいな,My wage is low. I wish it were higher
+0050CD07,給料が、少ない。もっと多くしてほしいな,My wage is low. I wish it were higher
+0050CE06,レジがないんですけど・・・,There's no register...
+0050CF02,レジがないんですけど・・・,There's no register...
+0050CFA7,店長、お金が少なく破産しそうです。お金をかりましょう。,"Boss, we're nearly broke. Let's take out a loan."
+0050D09B,店長、本がありません。,"Boss, we have no books."
+0050D18C,店長、写真現像受付のサービスを行いませんか。,"Boss, shall we offer photo developing?"
+0050D280,店長、宅配便受付のサービスを行いませんか。,"Boss, shall we accept parcels for delivery?"
+0050D374,店長、この店でポスターを取り扱いましょう。,"Boss, let's sell posters in this store."
+0050D4A1,店長、この店でも図書券を取り扱うと便利になりますよ。,"Boss, accepting book vouchers would be handy."
+0050D546,店長、耐震度が低すぎます。もっとあげましょう。,"Boss, our quake resistance is far too low. Let's raise it."
+0050D59D,店長、耐震度が低いです。もっとあげましょう。,"Boss, our quake resistance is low. Let's raise it."
+0050D642,店長、お店がきたなすぎます。,"Boss, the store is far too dirty."
+0050DC2A,今日の利益は,Today's profit: 
+0050DC50,円でした。,¥.
+0050DD47,今日の利益は,Today's profit: 
+0050DD6D,円で、黒字でした。,"¥, in the black."
+0050DE64,今日の利益は,Today's profit: 
+0050DE8A,円で、赤字でした。,"¥, in the red."
+0050FD30,月,/
+0050FD40,日号, issue
+00510E8C,今日は、業界新聞の発売日です。,The trade newspaper comes out today.
+00511656,本棚が満杯になってしまいました,The bookshelves are full
+005116D5,本棚が満杯になってしまいました,The bookshelves are full
+00511A0A,書籍を入荷しました,Books have arrived
+00512ADC,本棚が満杯になってしまいました,The bookshelves are full
+00512BF6,本棚が満杯になってしまいました,The bookshelves are full
+00512F96,雑誌を入荷しました,Magazines have arrived
+00513BB2,ジュースが売れました ,Drinks sold: 
+00513BBC,本 +,", +"
+00513BD6,円,￥
+0051F105,お店の名前を決めてください,Please choose a name for your store
+0052850B,営業中,- Open
+00528517,閉店中,- Closed
+00528569,お店の情報-,Store: 
+0052865C,円,¥
+0052872F,冊,
+00528802,冊,
+005288D5,冊,
+00528B68,日曜日,Sun
+00528BDF,月曜日,Mon
+00528C56,火曜日,Tue
+00528CCD,水曜日,Wed
+00528D44,木曜日,Thu
+00528DBB,金曜日,Fri
+00528E2B,土曜日,Sat
+00528E94,午後 ,PM 
+00528EE8,午前 ,AM 
+00529002,人,
+0053104B,円,¥
+00531185,冊,
+00531894,円,¥
+005319AD,冊,
+00531E14,円,¥
+00531F2D,冊,
+005348AB,円,¥
+005349BB,円,¥
+00534CCF,冊,
+00535538,円,¥
+00536D63,発売,
+00536FB2,円,¥
+0053713A,円,¥
+00537373,円,¥
+00537489,冊,
+0053772D,100万,1M
+00537790,200万,2M
+005377FF,10万,100K
+00537862,20万,200K
+00537A8C,1万,10K
+00537AEF,2万,20K
+00537C54,10万,100K
+00537CB7,20万,200K
+00537E19,100万,1M
+00537E7C,200万,2M
+00538754,冊,
+005388DD,円,¥
+00538A4D,円,¥
+00538C65,円,¥
+00539077,冊,
+0053920B,円,¥
+00539384,円,¥
+0053959C,円,¥
+00539BC5,発売,
+00539E1A,円,¥
+00539FAB,円,¥
+0053A1EA,円,¥
+0053A303,冊,
+0053A619,円,¥
+0053A797,円,¥
+0053ABA5,冊,
+0053AE6C,100万,1M
+0053AECF,200万,2M
+0053AF59,10万,100K
+0053AFBC,20万,200K
+0053B1E4,1万,10K
+0053B247,2万,20K
+0053B3AC,10万,100K
+0053B40F,20万,200K
+0053B571,100万,1M
+0053B5D4,200万,2M
+0053BFF5,発売,
+0053C24A,円,¥
+0053C3DB,円,¥
+0053C61A,円,¥
+0053C733,冊,
+0053CA49,円,¥
+0053CBC7,円,¥
+0053CFD5,冊,
+0053D29C,100万,1M
+0053D2FF,200万,2M
+0053D389,10万,100K
+0053D3EC,20万,200K
+0053D614,1万,10K
+0053D677,2万,20K
+0053D7DC,10万,100K
+0053D83F,20万,200K
+0053D9A1,100万,1M
+0053DA04,200万,2M
+0053E3AA,冊,
+0053E52C,冊,
+0053E6A6,円,¥
+0053E81D,円,¥
+0053EA2F,円,¥
+0053F0CD,お店の店員です,Works at the store
+0053FE9E,歳,
+00540225,円,¥
+00540B0D,歳,
+00540E91,円,¥
+005415B4,歳,
+00541914,円,¥
+00542146,お客さん,Customer
+0054254C,歳,
+005427A9,回,
+005429A0,掃除業者,Cleaning company
+00542B7A,歳,
+00542C25,清掃業者です,A cleaning company
+00542C88,店員の情報,Employee info
+0054301B,歳,
+00543126,円,¥
+005439D9,掃除業者,Cleaning company
+00546610,円,¥
+0054760E,円,¥
+00547B7E,円,¥
+005488B8,レジが遅い！,The register is slow!
+005489C5,レジがない！,There's no register!
+00548ABA,レジがない！,There's no register!
+00548BA1,レジが速くてとても助かる,"The register is fast, which is a big help"
+00548C14,マンガの本が欲しいな,I'd like some manga
+00548C87,小説をたくさん入れて欲しいな,I'd like them to stock lots of novels
+00548D25,お店がきれいだ。,The store is clean.
+00548DCD,お店が汚すぎる！！こんなお店には行きたくない・・・,The store is filthy!! I don't want to shop here...
+00548E6E,お店がちょっと汚い。,The store is a bit dirty.
+00548F0F,本の立読みが自由にできて、うれしい！,I'm glad I can read books freely in the store!
+00548FB0,本がきたない。,The books are dirty.
+00549051,本の立読みもできるし、本がきれいでうれしい。,I can read in the store and the books are clean. Great.
+005490F2,本の立読みができないと、どの本がいいかわからない。,"If I can't read in the store, I can't tell which book is good."
+005492EB,お店が崩れそう・・・もっと耐震度をあげてほしい。,The store looks ready to collapse... Make it quake-proof.
+0054938C,あなたのお店で素敵な本がみつかった。ありがとう。,I found a wonderful book at your store. Thank you.
+005494A9,とても良いお店だ。文句の付けようがない,A very good store. I have no complaints
+00549681,本棚がない！,There are no bookshelves!
+0054971F,本がない！,There are no books!
+0054975E,本棚がたくさんあってうれしい。,I'm glad there are lots of bookshelves.
+00549853,本が少ないよー。,There aren't many books.
+005498F2,本がたくさんあってうれしい。,I'm glad there are lots of books.
+00549992,写真現像受付のサービスをしてほしいな,I'd like a photo developing service
+00549A35,宅配便受付のサービスをしてくれると助かる,A parcel delivery service would be a help
+00549AD8,ポスター取り扱いのサービスをぜひして！,Please sell posters!
+00549B7B,図書券を取り扱ってくれると便利だな,It would be handy if they took book vouchers
+00549C62,店長の銅像のセンスがない・・・,That statue of the manager is so tasteless...
+00549D09,店員さんがいない。,There are no staff.
+0054A9DD,現在営業中です、店員の解雇は閉店中に行ってください,The store is open. Please dismiss employees after closing
+0054AA89,本当に解雇しますか？,Really dismiss this employee?
+0054ADFD,お店の店員です,Works at the store
+0054B8DD,歳,
+0054BE49,円,¥
+0054C587,歳,
+0054CB17,円,¥
+0054D59C,歳,
+0054DC79,円,¥
+0054E746,お店の毎日利益表,Daily store profit
+0054E7F6,お店の毎月利益表,Monthly store profit
+0054E8A6,お店の毎年利益表,Yearly store profit
+0054EC67,円,¥
+0054ED93,円,¥
+0054EF11,円,¥
+0054F1BF,円,¥
+0054F287,円,¥
+0054F351,円,¥
+0054FCDC,年,-
+0054FCEC,月末 ==, month-end ==
+0054FE1C,日曜日,Sun
+0054FE6E,月曜日,Mon
+0054FEC0,火曜日,Tue
+0054FF12,水曜日,Wed
+0054FF64,木曜日,Thu
+0054FFB6,金曜日,Fri
+00550005,土曜日,Sat
+00550056,午後 , PM 
+005500B0,午前 , AM 
+00550133,資金,
+00550160,円 , yen  
+00550170,年 ,-
+00550180,月 ,-
+00550190,日 , 
+005501A0,時,:00
+005504E2,赤字,Loss
+005505B4,黒字,Profit
+005506D6,冊,
+005507D0,円,¥
+005509D4,円,¥
+00550B20,円,¥
+00550CDC,円,¥
+00550FF0,円,¥
+005510EA,円,¥
+005511D9,円,¥
+00551D91,     すべての保険費用を合計すると月々,     All your insurance together costs 
+00551DAB,円かかります。,¥ per month.
+0055313E,耐震工事を行いますか。,Earthquake-proof the store?
+0055363C,現在、閉店時間近いので掃除は明日以降にしてください。,It's almost closing time. Please clean tomorrow or later.
+005536DC,掃除を行いますか。,Clean the store?
+00554250,耐震工事,Earthquake-proofing
+005543DF,円,¥
+005544BF,円,¥
+005545C1,円,¥
+00554642,お店を掃除します,Clean the store
+005547B8,円,¥
+005548F4,円,¥
+00554A34,円,¥
+00554B74,円,¥
+00554C76,円,¥
+00554FA3,円,¥
+005550C6,円,¥
+005551E9,円,¥
+005553D3,円,¥
+005554F6,円,¥
+00555619,円,¥
+00555803,円,¥
+00555926,円,¥
+00555A49,円,¥
+00555C9C,この備品は現在燃えています・・・,This equipment is on fire right now...
+00555D7C,現在営業中です、閉店中に備品の撤去を行ってください,The store is open. Please remove equipment after closing
+00556070,この本棚を撤去すると現在持っている本が入りきらなくなるので,"Without this bookshelf your books will not all fit,"
+0055607A,      処分される本があります。本当に撤去しますか？,so some will be thrown away. Really remove it?
+0055615F,本当に撤去しますか？,Really remove it?
+0055743F,現在営業中です、放火は閉店中に行ってください・・・,The store is open. Please commit arson after closing...
+005574DF,本当に燃やしますか？,Really burn it?
+00557F6D,冊,
+00558040,回,
+0055AA68,円,¥
+0055AB63,円,¥
+0055AD5C,冊,
+0055B1EE,円,¥
+0055BA80,冊,
+0055BC48,冊,
+0055BDC2,円,¥
+0055BF3B,円,¥
+0055C152,円,¥
+0055C642,冊,
+0055C75A,冊,
+0055C8BC,円,¥
+0055CA2C,円,¥
+0055CC44,円,¥
+0055D01A,冊,
+0055D130,冊,
+0055D2AA,円,¥
+0055D41F,円,¥
+0055D636,円,¥
+0055DE39,冊,
+0055DF47,円,¥
+0055E04E,円,¥
+0055E1C4,円,¥
+0055E62B,円,¥
+0055E7A3,円,¥
+0055EA63,冊,
+0055F2A9,冊,
+0055F3B7,円,¥
+0055F4BE,円,¥
+0055F634,円,¥
+0055FA9B,円,¥
+0055FC13,円,¥
+0055FED3,冊,
+00560321,冊,
+0056048C,冊,
+0056060A,円,¥
+0056077D,円,¥
+0056098B,円,¥
+00561979,== 第,== Contest #
+00561986,回コンテスト ==, ==
+00561A3A,第,Contest #
+00561A44,回 全日本 本屋コンテスト, - All-Japan Bookstore Contest
+00562D2C,みなさん、こんにちは。 ,"Hello, everyone! "
+00562D31,第,Contest #
+00562D4C,回 ,: 
+00562D5C,全日本 本屋コンテストがやってきました。,the All-Japan Bookstore Contest is here.
+00562DA3,さっそく、備品設備賞を発表しましょう。この賞は、備品や設備が非常によかったお店に送られます。,"Let's start with the Equipment Award, for the store with the best equipment and facilities."
+00562FD9,画面をクリックしてください,Click the screen
+00563330,さあ、,"Now, "
+00563335,第,Contest #
+00563350,回 ,: 
+00563360,の備品設備賞は・・・,the Equipment Award goes to...
+00563860,です。,.
+005638A1,には賞金150万円が送られます。," receives 1,500,000¥ in prize money."
+005639E8,さて、次は努力賞です。この賞はこの3ヶ月間に非常に努力したお店に送られます。,"Next is the Effort Award, for the store that worked hardest over the last 3 months."
+00563A1F,さあ、,"Now, "
+00563A24,第,Contest #
+00563A3F,回 ,: 
+00563A4F,の努力賞は・・・,the Effort Award goes to...
+00563FAE,です。,.
+00563FEF,には賞金180万円が送られます。," receives 1,800,000¥ in prize money."
+00564138,そして、次は本売上賞です。この賞は3ヶ月間に一番多く本を売り上げたお店に送られます。,"Next is the Book Sales Award, for the store that sold the most books in the last 3 months."
+0056416B,さあ、,"Now, "
+00564170,第,Contest #
+0056418B,回 ,: 
+0056419B,の本売上賞は・・・,the Book Sales Award goes to...
+0056469C,です。,.
+005646C9,は、, sold 
+0056470E,冊売り上げました。このお店には、賞金80万円が送られます。," books and receives 800,000¥ in prize money."
+00564889,そして、次は清掃賞です。この賞は3ヶ月間に非常にきれいにしていたお店に送られます。,"Next is the Cleanliness Award, for the store kept cleanest over the last 3 months."
+005648C0,さあ、,"Now, "
+005648C5,第,Contest #
+005648E0,回 ,: 
+005648F0,の清掃賞は・・・,the Cleanliness Award goes to...
+00564E63,です。,.
+00564EA4,には賞金200万円が送られます。," receives 2,000,000¥ in prize money."
+00564FED,さて、グランプリの前に粗悪賞の発表です。この賞は3ヶ月間に清掃状況が悪いときや、,Before the Grand Prix comes the Worst Store Award. It goes to a store that was badly cleaned
+00565025,お客さんの評判が非常に悪いときに該当します。これに該当しますと営業停止になります・・,or very unpopular over the last 3 months. The winner has to close down...
+00565058,さあ、,"Now, "
+0056505D,第,Contest #
+00565078,回 ,: 
+00565088,の粗悪賞は・・・,the Worst Store Award goes to...
+00565394,なし,None
+0056565D,です。,.
+00565667,は、営業停止になります・・・, has to close down...
+00565709,なし,None
+00565740,今回は、粗悪賞はありませんでした。よかったですね。,There is no Worst Store this time. What a relief.
+00565778,そして遂に、次はグランプリの発表です。,"And now, at last, the Grand Prix."
+005657B0,グランプリはこの3ヶ月間すべてが一番優れていたお店に送られます。,The Grand Prix goes to the best store overall in the last 3 months.
+005657E7,さあ、,"Now, "
+005657EC,第,Contest #
+00565807,回 ,: 
+00565817,のグランプリは・・・,the Grand Prix goes to...
+00565FF4,です。,.
+00566035,には賞金1000万円が送られます。," receives 10,000,000¥ in prize money."
+00566189,というわけで、,"And so, "
+005661C9,が、グランプリに選ばれました。, has won the Grand Prix.
+0056622B,今回、各賞に選ばれなかったお店も、次は賞が取れるようがんばってください。,"Stores that didn't win this time, please do your best to win next time."
+00566289,では、また3ヶ月後の次回。,See you again in 3 months.
+00568BE5,円,¥
+00569A77,冊,
+0056C5B0,円,¥
+0056C6EC,冊,
+0056C7E7,冊,
+0056C95C,日後 , days: 
+0056C9BA,冊, books
+0056CA93,なし,None
+0056D099,１度に借金できるのは、3回までです。,You can have at most 3 loans at a time.
+0056D6C9,円,¥
+0056E64B,円,¥
+0056F0D9,銀行より ,Borrow 
+0056F0E3,円,￥
+0056F0ED,借ります, from the bank?
+0056FAB5,円,¥
+0056FB6F,円,¥
+0056FC45,円,¥
+0056FFFA,円,¥
+005700FE,円,¥
+00570510,円,¥
+00570602,円,¥
+00570E22,円,¥
+00571A4F,今日は,Today: 
+00571A59,年,-
+00571A63,月,-
+00571A6D,日,
+00571A77,です,
+00571D94,日曜日,Sun
+00571E17,月曜日,Mon
+00571E9A,火曜日,Tue
+00571F1D,水曜日,Wed
+00571FA0,木曜日,Thu
+00572023,金曜日,Fri
+005720A3,土曜日,Sat
+0057212C,日曜日,Sun
+0057217A,月曜日,Mon
+005721C8,火曜日,Tue
+00572216,水曜日,Wed
+00572264,木曜日,Thu
+005722B2,金曜日,Fri
+005722FD,土曜日,Sat
+00572352,午後 , PM 
+005723AE,午前 , AM 
+00572432,資金,
+00572459,円 , yen  
+00572469,年 ,-
+00572479,月 ,-
+00572489,日 , 
+00572499,時,:00
+005726A3,●今日発売の雑誌,* Magazines on sale today
+00572D38,→ ,> 
+00572FDF,なし,None
+00573081,●今日入荷の書籍,* Books arriving today
+00573202,→ ,> 
+00573392,なし,None
+00574E60,百冊,100
+00574ED1,2百冊,200
+00574F59,千冊,1000
+00574FCA,2千冊,2000
+0057658F,百万円,1M¥
+005765F2,2百万円,2M¥
+00576655,-百万円,-1M¥
+0057672E,1千万円,10M¥
+00576791,2千万円,20M¥
+005767F4,-1千万円,-10M¥
+005768CD,10万円,100K¥
+00576930,20万円,200K¥
+00576993,-10万円,-100K¥
+00577823,本当に撤去しますか？,Really remove it?
+00578B1C,回,
+0057B48D,金を、,Hand over 
+0057B4A7,円出せ！さもないと・・・・・,¥! Or else.....
+0057C79A,歳,
+0057CE77,円,¥
+0057E669,"お店に来たお客さんが1,000人を突破しました。","Over 1,000 customers have visited your store."
+0057E796,"お店に来たお客さんが5,000人を突破しました。","Over 5,000 customers have visited your store."
+0057E8C3,"お店に来たお客さんが10,000人を突破しました。","Over 10,000 customers have visited your store."
+0057F2DB,円,¥
+0057FD5C,歳,
+005802A6,円,¥
+005808C7,歳,
+00580E35,円,¥
+005819AE,円,¥
+00581CB4,新聞に広告を掲載します。費用は50万0000円です。,"Advertise in the newspaper? It costs 500,000￥."
+00581E94,ホームページを制作し、宣伝します。費用は100万0000円です。,"Create a website to advertise? It costs 1,000,000￥."
+00583AE5,ダイレクトメールを ,Send 
+00583AEF,通発送します。, direct mail letters?
+0058436A,円,¥
+00584438,円,¥
+00584520,円,¥
+005846EA,円,¥
+005847A4,円,¥
+0058487E,円,¥
+00584A1A,円,¥
+00584AD4,円,¥
+00584BAE,円,¥
+00584D4A,円,¥
+00584E04,円,¥
+00584EDE,円,¥
+0058507A,円,¥
+00585134,円,¥
+0058520E,円,¥
+005853AA,円,¥
+00585464,円,¥
+0058553E,円,¥
+005856DA,円,¥
+00585794,円,¥
+0058586E,円,¥
+00585D55,日曜日,Sun
+00585DC3,月曜日,Mon
+00585E31,火曜日,Tue
+00585E9F,水曜日,Wed
+00585F0D,木曜日,Thu
+00585F7B,金曜日,Fri
+00585FE2,土曜日,Sat
+0058603C,午後 ,PM 
+0058607E,午前 ,AM 
+00586192,小,Small
+005861FE,中,Medium
+00586263,大,Large
+005862E7,円,¥
+0058838E,宣伝映画を制作します。,Make a promotional film?
+00588BAF,円,¥
+00588C7D,円,¥
+00588D65,円,¥
+00588F2A,円,¥
+00588FE4,円,¥
+005890BE,円,¥
+0058925A,円,¥
+00589314,円,¥
+005893EE,円,¥
+0058958A,円,¥
+00589644,円,¥
+0058971E,円,¥
+00589B7A,テレビコマーシャルを放送します。,Broadcast a TV commercial?
+0058A39F,円,¥
+0058A46D,円,¥
+0058A555,円,¥
+0058A71A,円,¥
+0058A7D4,円,¥
+0058A8AE,円,¥
+0058AA4A,円,¥
+0058AB04,円,¥
+0058ABDE,円,¥
+0058AD7A,円,¥
+0058AE34,円,¥
+0058AF0E,円,¥
+0058B571,ポスターを ,Put up 
+0058B57B,枚貼ります。, posters?
+0058BDFA,円,¥
+0058BEC8,円,¥
+0058BFB0,円,¥
+0058C17A,円,¥
+0058C234,円,¥
+0058C30E,円,¥
+0058C4AA,円,¥
+0058C564,円,¥
+0058C63E,円,¥
+0058C7DA,円,¥
+0058C894,円,¥
+0058C96E,円,¥
+0058CB0A,円,¥
+0058CBC4,円,¥
+0058CC9E,円,¥
+0058CE3A,円,¥
+0058CEF4,円,¥
+0058CFCE,円,¥
+0058D16A,円,¥
+0058D224,円,¥
+0058D2FE,円,¥
+0059129D,壊れた本棚             ,Broken bookshelves:      
+005912AD,つ,
+005913B0,壊れた自販機           ,Broken vending machines: 
+005913C0,つ,
+005914C0,壊れたUFOキャッチャー  ,Broken UFO Catchers:     
+005914D0,つ,
+005915D0,壊れたプリント機械     ,Broken photo printers:   
+005915E0,つ,
+005931D6,円,¥
+00593F16,円,¥
+00595187,== 星の数が ,== Star rating is now 
+0059519F,つになりました ==, ==
+00597D6E,円,¥
+00598568,円,¥
+00598A5D,現在営業中です、閉店中にサービス備品の撤去を行ってください,The store is open. Please remove service equipment after closing
+00598AFD,本当に撤去しますか？,Really remove it?
+005995F6,円,¥
+00599F86,さま,
+0059B34F,年,-
+0059B359,月,
+0059BACF,冊,
+0059BC2F,円,¥
+0059C2E6,冊,
+0059C433,円,¥
+0059C71B,なし,None
+0059C8DA,日曜日,Sun
+0059C90E,月曜日,Mon
+0059C942,火曜日,Tue
+0059C976,水曜日,Wed
+0059C9AA,木曜日,Thu
+0059C9DB,金曜日,Fri
+0059CA0C,土曜日,Sat
+0059CE78,日 , 
+0059E333,被害保険に入っていたので、保険金,Your damage insurance paid out 
+0059E38F,円がおりました。,¥.
+0059E512,地震保険に入っていたので、保険金,Your earthquake insurance paid out 
+0059E564,円がおりました。,¥.
+0059E684,火災保険に入っていたので、保険金,Your fire insurance paid out 
+0059E6D6,円がおりました。,¥.

@@ -1,0 +1,85 @@
+OFFSET,OLD,NEW,NOTE
+0000023C,40000042,40000062,Make the last section executable
+000B3410,2c635c00,006d5e00,Send __vbaInputFile calls through the fix below
+001C3900,4d355a35603566357535a335bc35c435cb35de35e435f035043612362b3638364836553668366d368a3690369c36b636c936ef36ff3605371c372e373e37433748375b376237863796379b37c537cd37e837f237f83705380a3866387f38a3389139f239913a063b643b7b3b,046d5e005589e55657538b75080fb71e89d985c97407ff748d0c49ebf5ff750c56ff152c635c008d65f431ff39df7d378a443e02243f3c0c752a8b4cbd106683390875208b410885c074198378fc02751366833800750d51ff153c625c005966c701000047ebc55b5f5e5dc3,Reset one-NUL strings read by __vbaInputFile to Empty
+001061A0,558bec83ec,e977fd0d00,Replace the number formatter with one that adds thousands separators
+000AD941,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000AD956,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000AE335,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000AE34A,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000F0855,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000F09FC,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+000F0BA2,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00112F82,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+001305B4,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00130DC8,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00131348,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00133CC9,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00133DEA,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+001340ED,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00137B72,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00138495,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00139A3A,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00139BB8,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00139FC6,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0013BE6A,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0013BFE8,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0013C3F6,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0013D7D8,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0013D94A,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015738B,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00159E83,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00159F8C,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015A177,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015AE9E,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015B066,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015BA60,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015BB6D,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015C438,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015C54E,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015D257,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015DA49,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015DBC1,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015DE81,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015E6C7,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015EEB9,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015F031,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015F2F1,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015F73F,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0015F8AA,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00163B02,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00168030,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+00168E95,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0016B9FE,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0016BB0A,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0016BC05,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+0016BDAC,50635c00,006b5e00,Add thousands separators to an amount joined with __vbaVarCat
+001C3700,883191319931bd31c631cf31d431da31df31f3310832153222322d3267329132a032b032b532bb32c032d432e932f132fa3206331133473372338133913396339c33a233b233c533cd33d633e233ed332734523481348b3497349d34a434a934af34b534ca34d334dc34e134e734ed3408351b3524352c3550356f357835813586358c359235a735b035b935be35c435ca35e535f835013609362d3636363f3644364a364f3663367836853692369d36d736083719381f3834384138473871387f3886389838a538ab38e338f83815392e39423967399d39a339b039b639c239cf39d539da39363a7f3a943aa43ac53ad53adb3a093b0f3b2a3b383b463b4d3b5f3b6f3b7e3b8b3b993ba83be73bed3bf73bfd3b0a3c103c3e3c4c3c533c613c673c743c7a3ca83cb63cbd3ccb3cd13cde3ce43c0b3d3c3d483d4e3d5b3d613d883db93dc53dcb3dd83dde3d053e393e483e4e3e5b3e613e883ebc3ed13ef73e043f253f2c3f323f3f3f453f763f833f893f8e3f,316b5e0000000000000000000800000000000000086b5e0000000000ff742408680c6b5e00ff74240ce803000000c208005589e581ec00050000535657ff7510ff750cff7508ff1550635c008b550c66833a080f85f80000008b520831db85d2742b8b5afcd1eb7424668b02663d65ff741b663de5ff74156683f8200f85cf00000066837a02620f85c40000008b750866833e080f85b70000008b760885f60f84ac0000008b4efcd1e929d981f9900100000f879900000089cbe89c00000085c0741066837c46fe2e75088d58ffe88800000089da29c283fa047c758dbd04fbffff31d239ca7d3639c27e2339da7d1f505289d829d031d251b903000000f7f15985d25a58750866c7072c0083c70250668b04566689075883c70242ebc666c70700008d8504fbffff29c78978fcc745f0080000008945f88b4d08ff153c625c008d45f050ff750cff7508ff1550635c008b45085f5e5bc9c20c0089d885c07412668b5446fe6683ea306683fa09770348ebeac3,Thousands separators: formatter and __vbaVarCat wrapper
+00127E20,4c635c00,746c5e00,Print a month or day with two digits
+00127EAD,4c635c00,746c5e00,Print a month or day with two digits
+0016CC90,4c635c00,746c5e00,Print a month or day with two digits
+0016CD41,4c635c00,746c5e00,Print a month or day with two digits
+0016D13E,4c635c00,746c5e00,Print a month or day with two digits
+0016D1EF,4c635c00,746c5e00,Print a month or day with two digits
+0016D621,4c635c00,746c5e00,Print a month or day with two digits
+0016D6D2,4c635c00,746c5e00,Print a month or day with two digits
+0016F193,4c635c00,746c5e00,Print a month or day with two digits
+0016F216,4c635c00,746c5e00,Print a month or day with two digits
+001703BD,4c635c00,746c5e00,Print a month or day with two digits
+00170467,4c635c00,746c5e00,Print a month or day with two digits
+00171033,4c635c00,746c5e00,Print a month or day with two digits
+001710C8,4c635c00,746c5e00,Print a month or day with two digits
+00185016,4c635c00,746c5e00,Print a month or day with two digits
+001850A3,4c635c00,746c5e00,Print a month or day with two digits
+001C3874,a43fe93f00301a005401000032304c305c307d308d309330c130c730e230f030fe300531333142315b31613178317e3184319331,786c5e00ff742408ff742408ff154c635c0085c0741b8378fc0275150fb70883e93183f908770a8d0c898d044d706d5e00c20800,Two-digit month or day: __vbaStrVarVal wrapper
+001C396C,843b9e3bab3bb33bc53bdf3bec3bf43b063c0c3c1c3c243c353c5f3c6a3cfd3c243d313d363d503d7d3d923daf3dcc3de93d583e663e7c3e823eb03ebe3ec53ecf3ede3ee33ef63e013f233f2a3f473f5c3f7e3f923fa53fae3f,040000003000310000000400000030003200000004000000300033000000040000003000340000000400000030003500000004000000300036000000040000003000370000000400000030003800000004000000300039000000,Two-digit month or day: texts 01 to 09
+000B3062,ff97b0020000,e8992d130090,Open the store window at full size
+00124A2C,ff92b0020000,e8cf130c0090,Open the store window at full size
+00126C89,ff92b0020000,e872f10b0090,Open the store window at full size
+000C162E,ff918c000000,e80a48120090,Move the status window down when the store is expanded
+000C1B03,ff918c000000,e83543120090,Move the status window down when the store is expanded
+00000A44,0048a845,00000000,Always grow the store window when the store is expanded
+00000A48,0030ed45,00000000,Always grow the store window when the store is expanded
+00000A54,00c0b745,00000000,Always grow the store window when the store is expanded
+00000A58,00f00746,00000000,Always grow the store window when the store is expanded
+001C3600,e334e83444355d3581356f36d0366f37e4374238593862387c3889389138a338bd38ca38d238e438ea38fa38023913393d394839dd39043a113a163a303a5d3a723a8f3aac3ac93a383b463b5c3b623b903b9e3ba53baf3bbe3bc33bd63be13b033c0a3c273c3c3c5e3c723c853c8e3c933c993cc53c243d2c3d333d3c3d413d473d4c3d633d783d803d8c3d973dba3dc83dec3d533e593ec83ed73e023f113f213f263f2c3f323f423f553f5d3f663f723f7d,56518b74240c89e050568b06ff90880000006800a00c46568b06ff9084000000680080bb45568b06ff908c000000e83a000000598b165effa2b002000056518b74240c89e050568b06ff9088000000ff742410568b06ff908c00000050ff742404e8070000005958595ec208005751a1685b5a0085c07438668378480175318b3d946d5a0085ff742789e050578b07ff50788b04243b44240c751589e050568b06ff9088000000ff3424578b07ff507c595fc3,Store window size and status window position

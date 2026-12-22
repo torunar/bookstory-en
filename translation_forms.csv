@@ -1,0 +1,166 @@
+OFFSET,JAPANESE,ENGLISH
+00045A2B,今日は,Today
+0004605B,閉じる,Close
+00046082,「→」がついている雑誌を入荷しています。,You are ordering magazines marked with >
+000460D1,年,-
+0004611D,月,-
+00046169,日,
+0004629A,日曜日,Sunday
+001DB887,ビジュアルウインドウ(&V),Game Window (&V)
+001E2B38,== バージョン情報 ==,== Version Info ==
+001E455F,== 心tart New Game  ==,== Start New Game ==
+001E50C8,資金,Cash
+001E524E,Y,-
+001E5279,M,-
+001E52A4,D,
+001E6EBC,10000000 Yen,   10000000¥
+001E78C0,0 Yen,   0¥
+001E78EF,0円,0¥
+001E791C,0円,0¥
+001EADC7,雑誌名,Title
+001ECF5C,0歳,0
+001EDD33,0 Yen,   0¥
+001EDDDF,あああ,
+001EF1CD,== 強盗  ==,= Robber =
+001EF209,名前,Name
+001EF234,謎,??
+001EF260,年齢,Age
+001EF28B,??歳,??
+001EF2B8,強盗です！,A robber!
+001EFA15,気力,Mood
+001EFA43,能力,Abil
+001EFB7B,== 店員の情報 ==,== Employee ==
+001EFC2F,給料,Wage
+001EFC80,年齢,Age
+001EFCD1,名前,Name
+001EFD41,== 掃除業者の情報 ==,== Cleaning Staff ==
+001F0479,年齢,Age
+001F04CA,名前,Name
+001F3908,12歳,12
+001F39E1,0 Yen,   0¥
+001F512C,テナント代,Rent
+001F6179,合計,Sum
+001F855C,たくさん,A lot
+001F8586,ふつうに,Normal
+001F85B7,すこし,Little
+001F85E3,費用計算,Costs
+001F863B,円,¥
+001F8666,円,¥
+001F8691,円,¥
+001F86BD,残金,Left
+001F86EB,掃除費用,Cleaning
+001F871D,現在資金,Cash now
+001F8750,掃除する,Clean
+001F877B,キャンセル,Cancel
+001F8804,掃除方法選択,How to clean
+001F886B,== 掃除を行います  ==,== Clean the Store ==
+001F907B,Yen,  ¥
+001F90A7,Yen,  ¥
+001F90D3,Yen,  ¥
+001FA58D,0 yen,   0¥
+001FA5BC,0 yen,   0¥
+001FA5EB,0 yen,   0¥
+001FD353,入荷決定してから 3日後に本が届きます>>,Books arrive 3 days after ordering >>
+00201BB6,日,
+00201BE4,月,-
+00201C12,年,-
+00201CCB,日,
+00201CF9,月,-
+00201D27,年,-
+00201DE0,日,
+00201E0E,月,-
+00201E3C,年,-
+00204B4A,Y,-
+00204B75,M,-
+00204BA0,D,
+0020574B,Day - Debt,(borrowed)
+0020577D,M,-
+002057A8,Y,-
+002063A9,速度,Rate
+00206EE1,2百冊,200
+00206FA0,百冊,100
+00206FCE,0冊,0
+00207AD9,百冊,100
+00207D5F,0円,0¥
+00207D8C,百冊,100
+00207E1A,2百冊,200
+00209336,地震です,Quake!
+0020A2DC,"  お金を、払わなかったので強盗は怒
+って店長を刺してしまいました・・・
+  その後の捜査で犯人は捕まりましたが、店長がいなくなりこのままお店を続けられなくなり営業停止に陥ってしまいました。
+","  You refused to hand over the
+money, so the robber stabbed
+the manager...
+  The robber was later caught,
+but without a manager the
+store had to close down.
+"
+0020A43C,"   あなたの、お店は営業状況が非常
+に悪かったので営業停止になってしま
+いました。
+   もし次にまたお店を開くときがあった
+ら、営業停止にならないようがんばっ
+てください。
+","  Your store was doing very
+badly, so it had to close.
+  If you ever open a store
+again, do your best to
+keep it in business.
+"
+0020A511,"  あなたの、お店は資金不足になりこ
+れ以上営業できなくなってしまいました
+。
+  もし、次のまたお店を開く時があった
+ら、資金不足に陥らないよう気をつけて
+ください。
+","  Your store ran out of money
+and had to close.
+  If you ever open a store
+again, be careful not to
+run out of money.
+"
+0020E9E2,給料,Wage
+0020EACD,給料,Wage
+0021B6E2, yen,   ¥
+0021B762,能力,Abil
+0021B7B8,12歳,12
+0021B837,気力,Mood
+0021B90C,== 給料を変更します ==,== Change the Wage ==
+00224A71,時,
+00224A9D,日曜日,Sunday
+00224B53,日,
+00224B7F,月,-
+00224BAB,年,-
+0022569E,==燭reate theatre ad ==,== Create Movie Ad ==
+002273D3,図書券の取り扱い,Book vouchers
+00227405,取り扱わない,Don't accept
+00227435,取り扱う,Accept
+00227461,ポスター1枚につき1000円の利益です。,You earn 1000¥ per poster.
+002274AC,費用 月 2万円,20K¥/month
+002274E3,費用 月 2万円,20K¥/month
+0022751A,配達物1つにつき1000円の利益です。,You earn 1000¥ per parcel.
+00227563,費用 月 2万円,20K¥/month
+0022759A,フィルム1本につき800円の利益です。,You earn 800¥ per film.
+002275E4,費用 月 2万円,20K¥/month
+0022761B,図書券 1枚につき 500円の利益です。,You earn 500¥ per voucher.
+0022B33B,8月55日,8/55
+0022B6F6,今月のお店,This Month
+0022B8C0,TOP MAGS,Top Mags
+0022BA88,TOP BOOKS,Top Books
+0022C494,ほんのなめ,Book title
+0022C4C8,1000円,1000¥
+0022CD83,1000円,1000¥
+0022CDB3,ほんのなめ,Book title
+0022CF8F,== 週OP 10 MOST POPULAR BOOKS ==,== TOP 10 MOST POPULAR BOOKS ==
+0022DE78,== 庚onthly Update ==,== Monthly Update ==
+0022E5F1,== 抗ecent Industry News ==,== Recent Industry News ==
+0022EE9F,全日本本屋協会,Bookstore Assn
+0022F59B,== 榛our store has a new rating!  ==,== Your store has a new rating! ==
+0023065B,0円,0¥
+00230F82,== サービス備品の情報です ==,== Service Equipment Info ==
+00231863,ます。,
+002318BA,賞金1000万円とこの表彰状をおくります,You receive 10M¥ and this award.
+0023192F,ストでグランプリを獲得しましたので,All-Japan Bookstore Contest.
+002319A2,  あなたのお店は全日本本屋コンテ,  You won the Grand Prix of the
+00231A90,全日本本屋協会,Bookstore Assn
+002335B3,== お店の立読み対策を決定します  ==,== Choose a Browsing Policy ==
