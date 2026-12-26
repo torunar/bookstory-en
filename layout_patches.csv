@@ -1,396 +1,396 @@
 OFFSET,OLD,NEW,NOTE
-00001780,0078a545,0018ce45,Form17 width limit
-00001800,0078a545,0028dc45,Form23 width limit
-000460DD,48037800ff007701,57037800a5007701,Form27 Label1(4) date
-000460E9,02,00,Form27 Label1(4) date alignment
-00046129,a0057800ff007701,73057800a5007701,Form27 Label1(5) date
-00046135,02,00,Form27 Label1(5) date alignment
-000461C3,78007800df027701,78007800df027701,Form27 Label2(4) date
-0004620F,3804780077017701,fc03780077017701,Form27 Label2(5) date
-0004621B,01,02,Form27 Label2(5) date alignment
-0004625A,9006780077017701,1806780077017701,Form27 Label2(6) date
-00046266,01,00,Form27 Label2(6) date alignment
-0009BAA8,00d00446,00006146,Main window width
-0009BBFB,0080d445,00601f46,Main window height
-00166479,0078a545,0018ce45,Form17 width
-00166787,0070a545,0010ce45,Form17 width
-00169E93,0078a545,0028dc45,Form23 width
-0016A186,0070a545,0020dc45,Form23 width
-001C4D64,0c000080,80808000,Main window background colour
-001E4E92,cc15000074040000,cc15000037050000,Form4 size
-001E4ED7,c2010000,0d020000,Form4 line
-001E4EE1,c2010000,0d020000,Form4 line
-001E4F09,78000e01cf03b400,78003b014803d200,Form4 Label1(11)
-001E4F15,02,00,Form4 Label1(11) alignment
-001E4F35,c0030e019f06b400,c0033b019f06d200,Form4 label
-001E4F64,100eb20286018700,100e570386018700,Form4 bar
-001E4F93,100ea20386018700,100e560486018700,Form4 bar
-001E4FC4,100eb20257038700,100e570357038700,Form4 bar
-001E4FED,9411b2026702b400,941139036702d200,Form4 label
-001E501C,b80bb2026702b400,b80b39036702d200,Form4 label
-001E504B,b80ba2036702b400,b80b38046702d200,Form4 label
-001E5077,9411a2036702b400,941138046702d200,Form4 label
-001E50A8,100ea20357038700,100e560457038700,Form4 bar
-001E50D1,b90a0e01ef01b400,b80b3b01d101d200,Form4 Label1(0)
-001E50DD,02,00,Form4 Label1(0) alignment
-001E50F7,300c0e015208b400,980d3b01ea06d200,Form4 Label2(0)
-001E512B,7800ef014704b400,78003a02c003d200,Form4 Label1(1)
-001E5137,02,00,Form4 Label1(1) alignment
-001E515D,3804ef012706b400,38043a022706d200,Form4 label
-001E518F,3804c1022706b400,380439032706d200,Form4 label
-001E51C2,7800c102cf03b400,78003903c003d200,Form4 Label1(2)
-001E51CE,02,00,Form4 Label1(2) alignment
-001E51F7,78009303cf03b400,78003804c003d200,Form4 Label1(3)
-001E5203,02,00,Form4 Label1(3) alignment
-001E5229,380493032706b400,380438042706d200,Form4 label
-001E5254,300c3c00ff00b400,a70d3c005a00d200,Form4 Label1(4) date
-001E5260,02,00,Form4 Label1(4) date alignment
-001E527F,b60d3c00ff00b400,880e3c005a00d200,Form4 Label1(5) date
-001E528B,02,00,Form4 Label1(5) date alignment
-001E52AA,5a0f3c00ff00b400,1d103c000f00d200,Form4 Label1(6) date
-001E52B6,02,00,Form4 Label1(6) date alignment
-001E52D8,c80a3c007701b400,300c3c007701d200,Form4 Label2(4) date
-001E5304,c60c3c00ff00b400,c50d3c00d200d200,Form4 Label2(5) date
-001E5310,01,02,Form4 Label2(5) date alignment
-001E5330,6a0e3c00ff00b400,b50e3c00f000d200,Form4 Label2(6) date
-001E533C,01,00,Form4 Label2(6) date alignment
-001E535D,56133c006702b400,56133c006702d200,Form4 label
-001E5388,66123c00ff00b400,66123c00ff00d200,Form4 label
-001E53B3,2c103c006702b400,2c103c006702d200,Form4 label
-001E53D9,100ed101e100e100,100e1c02e100e100,Form4 star
-001E53F8,000fd101e100e100,000f1c02e100e100,Form4 star
-001E5417,f00fd101e100e100,f00f1c02e100e100,Form4 star
-001E5436,e010d101e100e100,e0101c02e100e100,Form4 star
-001E5455,d011d101e100e100,d0111c02e100e100,Form4 star
-001E547E,b80bef016702b400,b80b3a026702d200,Form4 Label1(8)
-001E548A,02,00,Form4 Label1(8) alignment
-001E54A8,c2010000,0d020000,Form4 line
-001E54B2,c2010000,0d020000,Form4 line
-001E54D1,a3020000,0c030000,Form4 line
-001E54DB,a3020000,0c030000,Form4 line
-001E54FA,75030000,0b040000,Form4 line
-001E5504,75030000,0b040000,Form4 line
-001E5523,47040000,0a050000,Form4 line
-001E552D,47040000,0a050000,Form4 line
-001E5555,78003c00cf03b400,78003c00cf03d200,Form4 label
-001E5579,b0043c00af05b400,b0043c00af05d200,Form4 label
-001E780C,0d200000,a72b0000,Form6 width
-001E7834,b81a980dfb047701,5226980dfb047701,Form6 Command3
-001E7871,9a0b100e53071a04,4a10100e53071a04,Form6 Frame1
-001E7A3B,b81ad011fb047701,5226d011fb047701,Form6 Command2
-001E7A5F,a014980ddc05af05,d41c980ddc05af05,Form6 Picture4
-001E7F1D,70080000,200d0000,Form6 Line6(2) X2
-001E7FA7,70080000,200d0000,Form6 Line6(5) X2
-001E7FE7,b41eb301ff005f0a,4e2ab301ff005f0a,Form6 VScroll1
-001E800C,7800b3010f1e5f0a,7800b301a9295f0a,Form6 Picture1
-001E803A,c4ffc4ff28237710,c4ffc4ffc22e7710,Form6 Picture2
-001E806A,b40096001707b400,b4009600c70bb400,Form6 SSCheck1(0)
-001E808C,07089600cf03b400,b70c9600fb04b400,Form6 Label4(0)
-001E80B1,b80b0000,94110000,Form6 Line2(4) X1
-001E80BB,b80b0000,94110000,Form6 Line2(4) X2
-001E80DF,881d0000,22290000,Form6 Line1 X2
-001E8108,881d0000,22290000,Form6 Line3(0) X2
-001E8127,f8070000,a80c0000,Form6 Line2(1) X1
-001E8131,f8070000,a80c0000,Form6 Line2(1) X2
-001E8151,c70b96003a02b400,a31196006603b400,Form6 Label1(0)
-001E8176,100e0000,18150000,Form6 Line2(2) X1
-001E8180,100e0000,18150000,Form6 Line2(2) X2
-001E819F,881d0000,22290000,Form6 Line2(3) X1
-001E81A9,881d0000,22290000,Form6 Line2(3) X2
-001E81F2,100e96003a02b400,181596006603b400,Form6 Label3(0)
-001E8217,68100000,9c180000,Form6 Line2(5) X1
-001E8221,68100000,9c180000,Form6 Line2(5) X2
-001E8241,68103efe3a02b400,9c183efe3a02b400,Form6 Label7(0)
-001E8267,c0129600d70ab400,211b9600100eb400,Form6 Label8(0)
-001E8273,02,00,Form6 Label8(0) alignment
-001E828C,c0120000,f41a0000,Form6 Line2(7) X1
-001E8296,c0120000,f41a0000,Form6 Line2(7) X2
-001E82B6,681096003a02b400,9c1896003a02b400,Form6 Label9(0)
-001E82E1,b81af00ffb047701,5226f00ffb047701,Form6 Command1
-001E9D32,7800b112e709b400,7800b112970eb400,Form6 Label5(10)
-001EA250,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA264,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA278,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA28C,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA2A0,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA2B4,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA2C8,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA2DC,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA2F0,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA304,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA318,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA32C,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA340,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA354,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA368,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA37C,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA390,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA3A4,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA3B8,5f0afc12ff008700,0f0ffc12ff008700,Form6 ButtonD(0)
-001EA8CF,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA8E3,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA8F7,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA90B,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA91F,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA933,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA947,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA95B,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA96F,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA983,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA997,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA9AB,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA9BF,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA9D3,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA9E7,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EA9FB,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EAA0F,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EAA23,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EAA37,5f0a7512ff008700,0f0f7512ff008700,Form6 ButtonU(0)
-001EAA60,78008412e709ff00,78008412970eff00,Form6 Shape1(13)
-001EAA90,500a0000,000f0000,Form6 Line10(11) X2
-001EAACC,9006f00f6702b400,9006f00f1707b400,Form6 Label5(9)
-001EAAFC,9006d20f6702ff00,9006d20f1707ff00,Form6 Shape1(12)
-001EAB2B,400b0000,f00f0000,Form6 Line9(6) X2
-001EAB4B,e808f00f6702b400,980df00f6702b400,Form6 Label6(8)
-001EABEB,a014c60caf05b400,d41cc60caf05b400,Form6 Label5(3)
-001EAC1B,9015990ccf03ff00,c41d990ccf03ff00,Form6 Shape1(10)
-001EACE8,400b0000,f00f0000,Form6 Line7(2) X2
-001EAD4B,6e0a110d6702b400,1e0f110d9303b400,Form6 Label5(7)
-001EAD79,500ae40c6702ff00,000fe40c9303ff00,Form6 Shape1(7)
-001EAD9E,500a0000,000f0000,Form6 Line7(1) X1
-001EADA8,d0110000,041a0000,Form6 Line7(1) X2
-001EAE32,481248125802ff00,7c1a48125802ff00,Form6 Label10(3)
-001EAE61,d0118610d002ff00,041a8610d002ff00,Form6 Label10(1)
-001EAE94,901548127701ff00,c41d48127701ff00,Form6 Label10(0)
-001EAEC3,d011c40ed002ff00,041ac40ed002ff00,Form6 Label10(2)
-001EAEF2,9c090000,4c0e0000,Form6 Line7(0) X2
-001EAF12,580258110708b400,58025811b70cb400,Form6 Label6(4)
-001EAF3C,8c0a0000,3c0f0000,Form6 Line5 X2
-001EAFB2,e001880e6f09b400,a302880e7a0db400,Form6 Label6(2)
-001EAFBE,02,00,Form6 Label6(2) alignment
-001EAFD8,a80c200d3705b400,8412200d8f07b400,Form6 Label6(1)
-001EAFFE,d002200d9f06b400,d002200d4f0bb400,Form6 Label6(0)
-001EB032,701796006702b400,a41f96006702b400,Form6 Label2(5)
-001EB06D,e8089600df02b400,980d96000b04b400,Form6 Label2(1)
-001EB0AB,210c96006702b400,fd1196009303b400,Form6 Label10(4)
-001EB0E7,790e96006702b400,811596009303b400,Form6 Label2(3)
-001EB125,d11096006702b400,051996006702b400,Form6 Label2(6)
-001EB161,5a0087000708b400,5a008700b70cb400,Form6 Label2(0)
-001EB191,78007800e907ff00,78007800990cff00,Form6 Shape1(0)
-001EB1C1,70087800b103ff00,200d7800dd04ff00,Form6 Shape1(1)
-001EB1F1,300c78004902ff00,0c1278007503ff00,Form6 Shape1(2)
-001EB221,880e78004902ff00,901578007503ff00,Form6 Shape1(3)
-001EB251,e01078004902ff00,141978004902ff00,Form6 Shape1(4)
-001EB281,56137800d70aff00,8a1b78003d0eff00,Form6 Shape1(5)
-001F6704,b00496003f0c2c01,8700870009154a01,Monthly report title: full width of the blue bar
-001F671A,a42c0200,289a0100,Monthly report title: 10.5 pt font
-001F6811,2e00008003020006004c6162656c310001010700746865207265640002020005b80b000fcf03b4001203001f00ff033400008003010006004c6162656c31000101060077617320696e00020100040000000005d809000fef01b40012020014021f00ff032f00008003000006004c6162656c3100010106004d6f6e74682000020000051806000fcf03b40012010014011f00ff02,2900008003020006004c6162656c310001010200202000020200059411000fcf03b4001203001f00ff033400008003010006004c6162656c31000101060020202020202000020100040000000005c70b000f2b02b40012020014001f00ff033400008003000006004c6162656c310001010b0054686973206d6f6e74683a00020000055406000f5505b40012010014011f00ff02,"Monthly report: ""This month: Profit"" or ""This month: Loss"""
-001FA3FC,0d200000,a72b0000,Form21 width
-001FA42A,1815d011fb047701,4c1dd011fb047701,Form21 Command2
-001FA482,a80c300c7f081a04,8412300c7f081a04,Form21 Frame2
-001FA623,b81ad011fb047701,5226d011fb047701,Form21 Command3
-001FA651,9015300ce7095703,c41d300ce7095703,Form21 Frame1
-001FA6DB,b81af00ffb047701,5226f00ffb047701,Form21 Command1
-001FA71C,b41e6801ff005f0a,4e2a6801ff005f0a,Form21 VScroll1
-001FA741,780068010f1e5f0a,78006801a9295f0a,Form21 Picture1
-001FA76F,c4ffc4ff28237710,c4ffc4ffc22e7710,Form21 Picture2
-001FA79F,b40078001707b400,b4007800c70bb400,Form21 SSCheck1(0)
-001FA7C1,681096003a02b400,9c1896003a02b400,Form21 Label9(0)
-001FA7E6,c0120000,f41a0000,Form21 Line2(7) X1
-001FA7F0,c0120000,f41a0000,Form21 Line2(7) X2
-001FA810,c0129600d70ab400,211b9600100eb400,Form21 Label8(0)
-001FA81C,02,00,Form21 Label8(0) alignment
-001FA836,68103efe3a02b400,9c183efe3a02b400,Form21 Label7(0)
-001FA85B,68100000,9c180000,Form21 Line2(5) X1
-001FA865,68100000,9c180000,Form21 Line2(5) X2
-001FA885,980d9600c102b400,a0149600ed03b400,Form21 Label3(0)
-001FA8D3,881d0000,22290000,Form21 Line2(3) X1
-001FA8DD,881d0000,22290000,Form21 Line2(3) X2
-001FA8FC,980d0000,a0140000,Form21 Line2(2) X1
-001FA906,980d0000,a0140000,Form21 Line2(2) X2
-001FA926,c80a9600c102b400,a4109600ed03b400,Form21 Label1(0)
-001FA94B,f8070000,a80c0000,Form21 Line2(1) X1
-001FA955,f8070000,a80c0000,Form21 Line2(1) X2
-001FA97E,881d0000,22290000,Form21 Line3(0) X2
-001FA9A2,881d0000,22290000,Form21 Line1 X2
-001FA9C1,c80a0000,a4100000,Form21 Line2(4) X1
-001FA9CB,c80a0000,a4100000,Form21 Line2(4) X2
-001FA9EB,f8079600df02b400,a80c96000b04b400,Form21 Label4(0)
-001FAA2E,78007512e709b400,78007512970eb400,Form21 Label5(7)
-001FAA59,500a0000,000f0000,Form21 Line10 X2
-001FAA83,78004812e709ff00,78004812970eff00,Form21 Shape1(11)
-001FC725,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC739,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC74D,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC761,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC775,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC789,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC79D,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC7B1,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC7C5,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC7D9,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FC7ED,5f0a3912ff008700,0f0f3912ff008700,Form21 ButtonU(0)
-001FCD04,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD18,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD2C,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD40,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD54,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD68,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD7C,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCD90,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCDA4,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCDB8,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCDCC,5f0ac012ff008700,0f0fc012ff008700,Form21 ButtonD(0)
-001FCE5B,9006960f6702b400,9006960f1707b400,Form21 Label5(6)
-001FCE81,6009960fef01b400,100e960f1b03b400,Form21 Label6(1)
-001FCEAB,400b0000,1c110000,Form21 Line9 X2
-001FCED5,9006780f6702ff00,9006780f1707ff00,Form21 Shape1(9)
-001FD033,d11078006702b400,051978006702b400,Form21 Label2(6)
-001FD066,3d0e78006702b400,451578009303b400,Form21 Label2(3)
-001FD094,5e0b78006702b400,3a1178009303b400,Form21 Label10
-001FD0C8,70087800df02b400,200d78000b04b400,Form21 Label2(1)
-001FD0FC,701778006702b400,a41f78006702b400,Form21 Label2(5)
-001FD12C,38135a00d70aff00,6c1b5a003d0eff00,Form21 Shape1(5)
-001FD15C,e0105a004902ff00,14195a004902ff00,Form21 Shape1(4)
-001FD18C,100e5a00c102ff00,18155a00ed03ff00,Form21 Shape1(3)
-001FD1BC,4f0b5a00b202ff00,2b115a00de03ff00,Form21 Shape1(2)
-001FD1EC,70085a00d002ff00,200d5a00fc03ff00,Form21 Shape1(1)
-001FD220,f00078008f07b400,f00078003f0cb400,Form21 Label2(0)
-001FD250,78005a00e907ff00,78005a00990cff00,Form21 Shape1(0)
-001FD276,48031c110708b400,48031c11e30db400,Form21 Label6(4)
-001FD2A0,400b0000,1c110000,Form21 Line8 X2
-001FD2C4,300c0000,0c120000,Form21 Line7 X2
-001FD2E8,400b0000,1c110000,Form21 Line6 X2
-001FD308,5802100e5f0ab400,a302100ea50fb400,Form21 Label6(2)
-001FD314,02,00,Form21 Label6(2) alignment
-001FD32E,d002a80c7f08b400,d002a80c5b0eb400,Form21 Label6(0)
-001FD37E,980d8610b70cb400,a0148610e30db400,Form21 Label2(4)
-001FD39E,b81a0000,52260000,Form21 Line5 X1
-001FD3A8,980d0000,a0140000,Form21 Line5 X2
-0020038A,8d180000,a11d0000,Form17 width
-002003A8,c012e001ff000f0f,d417e001ff000f0f,Form17 VScroll1
-002003CD,7800e0015712870f,7800e0016b17870f,Form17 Picture2
-002003FB,88ff0000cf129f15,88ff0000e3179f15,Form17 Picture1
-0020042F,120c780086018700,2611780086018700,Form17 Shape(0)
-00200456,08070000,f00a0000,Form17 Line1(3) X1
-00200460,08070000,f00a0000,Form17 Line1(3) X2
-0020047F,60090000,740e0000,Form17 Line1(4) X1
-00200489,60090000,740e0000,Form17 Line1(4) X2
-002004B4,120c780057038700,2611780057038700,Form17 Shape10(0)
-002004D6,78007800bd06b400,78007800a50ab400,Form17 Label(0)
-002004FB,780f0000,8c140000,Form17 Line1(5) X1
-00200505,780f0000,8c140000,Form17 Line1(5) X2
-00200525,8d0978008502b400,a10e78008502b400,Form17 ZLabel(0)
-0020054B,080778004902b400,f00a78007503b400,Form17 KLabel(0)
-00200571,f00f78008502b400,041578008502b400,Form17 SLabel(0)
-002005C8,080796008502b400,f00a9600b103b400,Form17 Label1(7)
-002005FB,780096009f06b400,78009600870ab400,Form17 Label1(6)
-00200632,d80996005505b400,ec0e96005505b400,Form17 Label1(5)
-00200666,780f96007503b400,8c1496007503b400,Form17 Label1(4)
-00200696,780078009f06ff00,78007800870aff00,Form17 Shape1(0)
-002006C6,260778006702ff00,0e0b78009303ff00,Form17 Shape1(1)
-002006F6,9c097800eb05ff00,b00e7800eb05ff00,Form17 Shape1(2)
-00200726,960f78005703ff00,aa1478005703ff00,Form17 Shape1(3)
-00200ECC,91140000,671b0000,Form23 width
-00200EEA,c012e001ff00ff0f,9619e001ff00ff0f,Form23 VScroll1
-00200F0F,7800e00157127710,7800e0012d197710,Form23 Picture2
-00200F3D,6aff0000cf12870f,6aff0000e317870f,Form23 Picture1
-00200F67,08070000,f00a0000,Form23 Line1(3) X1
-00200F71,08070000,f00a0000,Form23 Line1(3) X2
-00200F90,60090000,740e0000,Form23 Line1(4) X1
-00200F9A,60090000,740e0000,Form23 Line1(4) X2
-00200FB9,78007800bd06b400,78007800a50ab400,Form23 Label(0)
-00200FDE,b80b0000,cc100000,Form23 Line1(5) X1
-00200FE8,b80b0000,cc100000,Form23 Line1(5) X2
-00201008,d8097800c201b400,ec0e7800c201b400,Form23 ZLabel(0)
-0020102E,080778004902b400,f00a78007503b400,Form23 KLabel(0)
-00201054,f40b78000d02b400,081178000d02b400,Form23 SLabel(0)
-00201079,100e0000,24130000,Form23 Line1(8) X1
-00201083,100e0000,24130000,Form23 Line1(8) X2
-002010A4,880e7800ed03b400,9c137800af05b400,Form23 ZaLabel(0)
-002010FF,780096009f06b400,78009600870ab400,Form23 Label1(9)
-0020113B,080796006702b400,f00a96009303b400,Form23 Label1(8)
-00201179,600996006702b400,740e96006702b400,Form23 Label1(7)
-002011B4,b80b96006702b400,cc1096006702b400,Form23 Label1(6)
-002011F7,100e9600bf04b400,241396008106b400,Form23 Label1(5)
-00201229,1f0e7800b004ff00,331378007206ff00,Form23 Shape1(4)
-00201259,d60b78003a02ff00,ea1078003a02ff00,Form23 Shape1(3)
-00201289,6f0978005802ff00,830e78005802ff00,Form23 Shape1(2)
-002012B9,080778005802ff00,f00a78008403ff00,Form23 Shape1(1)
-002012E9,780078008106ff00,78007800690aff00,Form23 Shape1(0)
-00201B31,b004c003ff00b400,ed03c003ff00b400,Form24 Label2(8) date
-00201B3F,01,00,Form24 Label2(8) date alignment
-00201B5F,d002c003ff00b400,fd02c003d200b400,Form24 Label2(7) date
-00201B6D,01,02,Form24 Label2(7) date alignment
-00201B8F,7800c0037701b400,6801c0037701b400,Form24 Label2(3) date
-00201BEB,c003c003ff00b400,c003c0035a00b400,Form24 Label1(7) date
-00201BF9,02,00,Form24 Label1(7) date alignment
-00201C19,e001c003ff00b400,df02c0035a00b400,Form24 Label1(3) date
-00201C27,02,00,Form24 Label1(3) date alignment
-00201C46,b004d002ff00b400,ed03d002ff00b400,Form24 Label2(2) date
-00201C54,01,00,Form24 Label2(2) date alignment
-00201C74,d002d002ff00b400,fd02d002d200b400,Form24 Label2(1) date
-00201C82,01,02,Form24 Label2(1) date alignment
-00201CA4,7800d0027701b400,6801d0027701b400,Form24 Label2(0) date
-00201D00,c003d002ff00b400,c003d0025a00b400,Form24 Label1(1) date
-00201D0E,02,00,Form24 Label1(1) date alignment
-00201D2E,e001d002ff00b400,df02d0025a00b400,Form24 Label1(0) date
-00201D3C,02,00,Form24 Label1(0) date alignment
-00201D5B,b004e001ff00b400,ed03e001ff00b400,Form24 Label2(6) date
-00201D69,01,00,Form24 Label2(6) date alignment
-00201D89,d002e001ff00b400,fd02e001d200b400,Form24 Label2(5) date
-00201D97,01,02,Form24 Label2(5) date alignment
-00201DB9,7800e0017701b400,6801e0017701b400,Form24 Label2(4) date
-00201E15,c003e001ff00b400,c003e0015a00b400,Form24 Label1(5) date
-00201E23,02,00,Form24 Label1(5) date alignment
-00201E43,e001e001ff00b400,df02e0015a00b400,Form24 Label1(4) date
-00201E51,02,00,Form24 Label1(4) date alignment
-00204B50,f807a005ff00b400,5f0aa0055a00b400,Form25 Label1(4) date
-00204B5C,02,00,Form25 Label1(4) date alignment
-00204B7B,d809a005ff00b400,400ba0055a00b400,Form25 Label1(5) date
-00204B87,02,00,Form25 Label1(5) date alignment
-00204BA6,b80ba005ff00b400,e40ca0053c00b400,Form25 Label1(6) date
-00204BB2,02,00,Form25 Label1(6) date alignment
-00204BD4,9006a0057701b400,e808a0057701b400,Form25 Label2(4) date
-00204C00,e808a005ff00b400,7d0aa005d200b400,Form25 Label2(5) date
-00204C0C,01,02,Form25 Label2(5) date alignment
-00204C2B,c80aa005ff00b400,6d0ba005ff00b400,Form25 Label2(6) date
-00204C37,01,00,Form25 Label2(6) date alignment
-002056CC,b0044803ff00b400,fd024803ff00b400,Form26 Label2(6) date
-002056D8,01,00,Form26 Label2(6) date alignment
-002056F8,d0024803ff00b400,0d024803d200b400,Form26 Label2(5) date
-00205704,01,02,Form26 Label2(5) date alignment
-00205726,780048037701b400,780048037701b400,Form26 Label2(4) date
-0020575A,a0054803bf04b400,b0044803bf04b400,Form26 Label1(6) date
-00205783,c0034803ff00b400,d00248035a00b400,Form26 Label1(5) date
-0020578F,02,00,Form26 Label1(5) date alignment
-002057AE,e0014803ff00b400,ef0148035a00b400,Form26 Label1(4) date
-002057BA,02,00,Form26 Label1(4) date alignment
-00224AD4,1a045802ff00b400,fd025802ff00b400,Form41 Label2(6) date
-00224AE0,01,00,Form41 Label2(6) date alignment
-00224B00,76025802ff00b400,0d025802d200b400,Form41 Label2(5) date
-00224B0C,01,02,Form41 Label2(5) date alignment
-00224B2E,780058027701b400,780058027701b400,Form41 Label2(4) date
-00224B86,66035802ff00b400,d00258025a00b400,Form41 Label1(5) date
-00224B92,02,00,Form41 Label1(5) date alignment
-00224BB2,e0015802ff00b400,ef0158025a00b400,Form41 Label1(4) date
-00224BBE,02,00,Form41 Label1(4) date alignment
-0022B8CA,7800a005cf03b400,3c00a005c003b400,Form48 Label4
-0022BA93,7800b004cf03b400,3c00b004c003b400,Form48 Label2
-0022D69E,a80c0000d9080000,841200004f0b0000,Form53 size
-0022D6C1,7800e001c70b9f06,7800e001a3111509,Form53 Picture1
-0022D6E3,3c003c00d70aeb05,3c003c00b3106108,Form53 Label1
-0022D729,78009600c70bb400,78009600a311b400,Form53 Label3
-0022D759,78007800c70bff00,78007800a311ff00,Form53 Shape1
-0022DE0F,a80c0000d9080000,841200004f0b0000,Form51 size
-0022DE32,7800e001c70b9f06,7800e001a3111509,Form51 Picture1
-0022DE54,3c003c00d70aeb05,3c003c00b3106108,Form51 Label1
-0022DE9C,f0009600d70ab400,f0009600b310b400,Form51 Label3
-0022DECC,78007800c70bff00,78007800a311ff00,Form51 Shape1
-0022E588,a80c0000d9080000,841200004f0b0000,Form52 size
-0022E5AB,7800e001c70b9f06,7800e001a3111509,Form52 Picture1
-0022E5CD,3c003c00d70aeb05,3c003c00b3106108,Form52 Label1
-0022E61B,f0009600d70ab400,f0009600b310b400,Form52 Label3
-0022E64B,78007800c70bff00,78007800a311ff00,Form52 Shape1
-002362B3,00000807f708b400,7800360634081c02,Customer complaint window: advice text on two lines
-00236323,f00096004f0bb400,f00087004f0be100,Customer complaint window: taller title
+00001780,0078a545,0018ce45,"Magazine Inventory: maximum width of the window raised, so the wider name column fits"
+00001800,0078a545,0028dc45,"Books in stock: maximum width of the window raised, so the wider name column fits"
+000460DD,48037800ff007701,57037800a5007701,"Today: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+000460E9,02,00,"Today: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00046129,a0057800ff007701,73057800a5007701,"Today: dash after the month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00046135,02,00,"Today: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+000461C3,78007800df027701,78007800df027701,"Today: year stays where it was, the rest of the date is lined up with it"
+0004620F,3804780077017701,fc03780077017701,"Today: month moved, so the date reads 2026-12-22 without gaps"
+0004621B,01,02,"Today: month centred, so the date reads 2026-12-22 without gaps"
+0004625A,9006780077017701,1806780077017701,"Today: day moved, so the date reads 2026-12-22 without gaps"
+00046266,01,00,"Today: day left-aligned, so the date reads 2026-12-22 without gaps"
+0009BAA8,00d00446,00006146,"Main window: starts wider, so the store and other windows have more room"
+0009BBFB,0080d445,00601f46,"Main window: starts taller, so the largest store and the status window under it fit"
+00166479,0078a545,0018ce45,"Magazine Inventory: wider window, so long magazine names fit on one line"
+00166787,0070a545,0010ce45,"Magazine Inventory: wider window, so long magazine names fit on one line"
+00169E93,0078a545,0028dc45,"Books in stock: wider window, so long book names fit on one line"
+0016A186,0070a545,0020dc45,"Books in stock: wider window, so long book names fit on one line"
+001C4D64,0c000080,80808000,"Main window: background is the same grey as the margins of the title picture, so the margins do not show on Windows"
+001E4E92,cc15000074040000,cc15000037050000,"Status window: taller window, to fit the more widely spaced rows"
+001E4ED7,c2010000,0d020000,Status window: line under a row moved down to space out the rows
+001E4EE1,c2010000,0d020000,Status window: line under a row moved down to space out the rows
+001E4F09,78000e01cf03b400,78003b014803d200,"Status window: Customers label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E4F15,02,00,"Status window: Customers label left-aligned, so the labels line up in a straight column"
+001E4F35,c0030e019f06b400,c0033b019f06d200,"Status window: number of customers moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E4F64,100eb20286018700,100e570386018700,Status window: Filth bar moved down to space out the rows
+001E4F93,100ea20386018700,100e560486018700,Status window: Seismic bar moved down to space out the rows
+001E4FC4,100eb20257038700,100e570357038700,Status window: Filth bar moved down to space out the rows
+001E4FED,9411b2026702b400,941139036702d200,"Status window: Filth value moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E501C,b80bb2026702b400,b80b39036702d200,"Status window: Filth label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E504B,b80ba2036702b400,b80b38046702d200,"Status window: Seismic label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E5077,9411a2036702b400,941138046702d200,"Status window: Seismic value moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E50A8,100ea20357038700,100e560457038700,Status window: Seismic bar moved down to space out the rows
+001E50D1,b90a0e01ef01b400,b80b3b01d101d200,"Status window: Cash label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E50DD,02,00,"Status window: Cash label left-aligned, so the labels line up in a straight column"
+001E50F7,300c0e015208b400,980d3b01ea06d200,"Status window: cash amount moved next to its label and taller, so the bottoms of letters like g and q are not cut off"
+001E512B,7800ef014704b400,78003a02c003d200,"Status window: Books sold label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E5137,02,00,"Status window: Books sold label left-aligned, so the labels line up in a straight column"
+001E515D,3804ef012706b400,38043a022706d200,"Status window: number of books sold moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E518F,3804c1022706b400,380439032706d200,"Status window: maximum number of books moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E51C2,7800c102cf03b400,78003903c003d200,"Status window: Max Books label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E51CE,02,00,"Status window: Max Books label left-aligned, so the labels line up in a straight column"
+001E51F7,78009303cf03b400,78003804c003d200,"Status window: books in stock label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E5203,02,00,"Status window: books in stock label left-aligned, so the labels line up in a straight column"
+001E5229,380493032706b400,380438042706d200,"Status window: number of books in stock moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E5254,300c3c00ff00b400,a70d3c005a00d200,"Status window: dash after the year moved, made narrower and made taller, so the date reads 2026-12-22 without gaps"
+001E5260,02,00,"Status window: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+001E527F,b60d3c00ff00b400,880e3c005a00d200,"Status window: dash after the month moved, made narrower and made taller, so the date reads 2026-12-22 without gaps"
+001E528B,02,00,"Status window: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+001E52AA,5a0f3c00ff00b400,1d103c000f00d200,"Status window: text after the day moved, made narrower and made taller, so the date reads 2026-12-22 without gaps"
+001E52B6,02,00,"Status window: text after the day left-aligned, so the date reads 2026-12-22 without gaps"
+001E52D8,c80a3c007701b400,300c3c007701d200,"Status window: year moved and made taller, so the date reads 2026-12-22 without gaps"
+001E5304,c60c3c00ff00b400,c50d3c00d200d200,"Status window: month moved, made narrower and made taller, so the date reads 2026-12-22 without gaps"
+001E5310,01,02,"Status window: month centred, so the date reads 2026-12-22 without gaps"
+001E5330,6a0e3c00ff00b400,b50e3c00f000d200,"Status window: day moved, made narrower and made taller, so the date reads 2026-12-22 without gaps"
+001E533C,01,00,"Status window: day left-aligned, so the date reads 2026-12-22 without gaps"
+001E535D,56133c006702b400,56133c006702d200,"Status window: day of the week taller, so the bottoms of letters like g and q are not cut off"
+001E5388,66123c00ff00b400,66123c00ff00d200,"Status window: H after the hour taller, so the bottoms of letters like g and q are not cut off"
+001E53B3,2c103c006702b400,2c103c006702d200,"Status window: hour taller, so the bottoms of letters like g and q are not cut off"
+001E53D9,100ed101e100e100,100e1c02e100e100,Status window: rating star moved down to space out the rows
+001E53F8,000fd101e100e100,000f1c02e100e100,Status window: rating star moved down to space out the rows
+001E5417,f00fd101e100e100,f00f1c02e100e100,Status window: rating star moved down to space out the rows
+001E5436,e010d101e100e100,e0101c02e100e100,Status window: rating star moved down to space out the rows
+001E5455,d011d101e100e100,d0111c02e100e100,Status window: rating star moved down to space out the rows
+001E547E,b80bef016702b400,b80b3a026702d200,"Status window: Rating label moved down to space out the rows, and taller, so the bottoms of letters like g and q are not cut off"
+001E548A,02,00,"Status window: Rating label left-aligned, so the labels line up in a straight column"
+001E54A8,c2010000,0d020000,Status window: line under a row moved down to space out the rows
+001E54B2,c2010000,0d020000,Status window: line under a row moved down to space out the rows
+001E54D1,a3020000,0c030000,Status window: line under a row moved down to space out the rows
+001E54DB,a3020000,0c030000,Status window: line under a row moved down to space out the rows
+001E54FA,75030000,0b040000,Status window: line under a row moved down to space out the rows
+001E5504,75030000,0b040000,Status window: line under a row moved down to space out the rows
+001E5523,47040000,0a050000,Status window: line under a row moved down to space out the rows
+001E552D,47040000,0a050000,Status window: line under a row moved down to space out the rows
+001E5555,78003c00cf03b400,78003c00cf03d200,"Status window: ""Bookstore"" label taller, so the bottoms of letters like g and q are not cut off"
+001E5579,b0043c00af05b400,b0043c00af05d200,"Status window: store name taller, so the bottoms of letters like g and q are not cut off"
+001E780C,0d200000,a72b0000,"Magazine Selection In Stock: wider window, so long magazine names fit on one line"
+001E7834,b81a980dfb047701,5226980dfb047701,Magazine Selection In Stock: Top 10 button moved right to keep it in place in the wider window
+001E7871,9a0b100e53071a04,4a10100e53071a04,"Magazine Selection In Stock: price details box moved right, so the wider name and description do not run into it"
+001E7A3B,b81ad011fb047701,5226d011fb047701,Magazine Selection In Stock: Cancel button moved right to keep it in place in the wider window
+001E7A5F,a014980ddc05af05,d41c980ddc05af05,"Magazine Selection In Stock: chart of the number of copies moved right, so the wider details do not run into it"
+001E7F1D,70080000,200d0000,"Magazine Selection In Stock: grid line of the number of copies chart lengthened, only the part inside the chart shows"
+001E7FA7,70080000,200d0000,"Magazine Selection In Stock: grid line of the number of copies chart lengthened, only the part inside the chart shows"
+001E7FE7,b41eb301ff005f0a,4e2ab301ff005f0a,Magazine Selection In Stock: scrollbar moved right to keep it in place in the wider window
+001E800C,7800b3010f1e5f0a,7800b301a9295f0a,"Magazine Selection In Stock: wider list area, so long magazine names fit on one line"
+001E803A,c4ffc4ff28237710,c4ffc4ffc22e7710,"Magazine Selection In Stock: wider list area, so long magazine names fit on one line"
+001E806A,b40096001707b400,b4009600c70bb400,"Magazine Selection In Stock: wider name column, so long magazine names fit on one line"
+001E808C,07089600cf03b400,b70c9600fb04b400,Magazine Selection In Stock: Release Date column values moved right and widened to make room for the wider name column
+001E80B1,b80b0000,94110000,Magazine Selection In Stock: line before the purchase price column moved right to make room for the wider name column
+001E80BB,b80b0000,94110000,Magazine Selection In Stock: line before the purchase price column moved right to make room for the wider name column
+001E80DF,881d0000,22290000,Magazine Selection In Stock: top line of the list lengthened to match the wider list
+001E8108,881d0000,22290000,Magazine Selection In Stock: bottom line of the list lengthened to match the wider list
+001E8127,f8070000,a80c0000,Magazine Selection In Stock: line before the Release Date column moved right to make room for the wider name column
+001E8131,f8070000,a80c0000,Magazine Selection In Stock: line before the Release Date column moved right to make room for the wider name column
+001E8151,c70b96003a02b400,a31196006603b400,Magazine Selection In Stock: purchase price column values moved right and widened to make room for the wider name column
+001E8176,100e0000,18150000,Magazine Selection In Stock: line before the selling price column moved right to make room for the wider name column
+001E8180,100e0000,18150000,Magazine Selection In Stock: line before the selling price column moved right to make room for the wider name column
+001E819F,881d0000,22290000,Magazine Selection In Stock: right edge of the list moved right to match the wider list
+001E81A9,881d0000,22290000,Magazine Selection In Stock: right edge of the list moved right to match the wider list
+001E81F2,100e96003a02b400,181596006603b400,Magazine Selection In Stock: selling price column values moved right and widened to make room for the wider name column
+001E8217,68100000,9c180000,Magazine Selection In Stock: line before the quantity column moved right to make room for the wider name column
+001E8221,68100000,9c180000,Magazine Selection In Stock: line before the quantity column moved right to make room for the wider name column
+001E8241,68103efe3a02b400,9c183efe3a02b400,Magazine Selection In Stock: hidden label above the list moved right with the quantity column
+001E8267,c0129600d70ab400,211b9600100eb400,Magazine Selection In Stock: notes column values moved right and widened to make room for the wider name column
+001E8273,02,00,"Magazine Selection In Stock: notes column left-aligned, so it is easier to read"
+001E828C,c0120000,f41a0000,Magazine Selection In Stock: line before the notes column moved right to make room for the wider name column
+001E8296,c0120000,f41a0000,Magazine Selection In Stock: line before the notes column moved right to make room for the wider name column
+001E82B6,681096003a02b400,9c1896003a02b400,Magazine Selection In Stock: quantity column values moved right to make room for the wider name column
+001E82E1,b81af00ffb047701,5226f00ffb047701,Magazine Selection In Stock: OK button moved right to keep it in place in the wider window
+001E9D32,7800b112e709b400,7800b112970eb400,"Magazine Selection In Stock: label for changing all quantities widened, so its text fits"
+001EA250,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA264,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA278,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA28C,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA2A0,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA2B4,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA2C8,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA2DC,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA2F0,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA304,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA318,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA32C,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA340,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA354,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA368,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA37C,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA390,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA3A4,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA3B8,5f0afc12ff008700,0f0ffc12ff008700,"Magazine Selection In Stock: down arrow button for changing all quantities moved right, after the wider label"
+001EA8CF,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA8E3,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA8F7,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA90B,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA91F,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA933,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA947,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA95B,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA96F,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA983,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA997,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA9AB,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA9BF,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA9D3,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA9E7,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EA9FB,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EAA0F,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EAA23,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EAA37,5f0a7512ff008700,0f0f7512ff008700,"Magazine Selection In Stock: up arrow button for changing all quantities moved right, after the wider label"
+001EAA60,78008412e709ff00,78008412970eff00,Magazine Selection In Stock: box behind the label for changing all quantities widened to match it
+001EAA90,500a0000,000f0000,Magazine Selection In Stock: line under the label for changing all quantities lengthened to match it
+001EAACC,9006f00f6702b400,9006f00f1707b400,"Magazine Selection In Stock: Available Inventory label widened, so its text fits"
+001EAAFC,9006d20f6702ff00,9006d20f1707ff00,Magazine Selection In Stock: box behind the Available Inventory label widened to match it
+001EAB2B,400b0000,f00f0000,Magazine Selection In Stock: line under the stock count of the selected magazine lengthened to match the wider label
+001EAB4B,e808f00f6702b400,980df00f6702b400,"Magazine Selection In Stock: stock count of the selected magazine moved right, after the wider label"
+001EABEB,a014c60caf05b400,d41cc60caf05b400,Magazine Selection In Stock: No. of Copies label moved right together with its chart
+001EAC1B,9015990ccf03ff00,c41d990ccf03ff00,Magazine Selection In Stock: box behind the No. of Copies label moved right together with its chart
+001EAC8F,3a00008003080006004c6162656c350001010c0052656c6561736520446174650002080004ffffff00057800790eef01b400121e0014021f00ff03280000801f020005004c696e6537001701020003f0000000043c0f000005400b0000063c0f0000ff032f0000801d080006005368617065310016010800020000ff0003000000000478004c0eef01ff000f8080ff001100ff033600008003070006004c6162656c350001010a00426f6f6b205469746c6500,3800008003080006004c6162656c350001010a004d656d6f2020202020200002080004ffffff00057800790eef01b400121e0014021f00ff03280000801f020005004c696e6537001701020003f0000000043c0f000005f00f0000063c0f0000ff032f0000801d080006005368617065310016010800020000ff0003000000000478004c0eef01ff000f8080ff001100ff033800008003070006004c6162656c350001010c0052656c65617365204461746500,"Magazine Selection In Stock: labels of the selected magazine corrected to ""Memo"" and ""Release Date"" (were ""Release Date"" and ""Book Title""), and the line under the description lengthened to match it"
+001EAD4B,6e0a110d6702b400,1e0f110d0b04b400,"Magazine Selection In Stock: label for the release date of the selected magazine moved right and widened, so a long name does not run into it"
+001EAD79,500ae40c6702ff00,000fe40c0b04ff00,"Magazine Selection In Stock: box behind the label for the release date of the selected magazine moved right and widened, so a long name does not run into it"
+001EAD9E,500a0000,000f0000,Magazine Selection In Stock: line under the release date of the selected magazine moved right and lengthened to match it
+001EADA8,d0110000,041a0000,Magazine Selection In Stock: line under the release date of the selected magazine moved right and lengthened to match it
+001EAE32,481248125802ff00,7c1a48125802ff00,Magazine Selection In Stock: scale label of the number of copies chart moved right together with the chart
+001EAE61,d0118610d002ff00,041a8610d002ff00,Magazine Selection In Stock: scale label of the number of copies chart moved right together with the chart
+001EAE94,901548127701ff00,c41d48127701ff00,Magazine Selection In Stock: scale label of the number of copies chart moved right together with the chart
+001EAEC3,d011c40ed002ff00,041ac40ed002ff00,Magazine Selection In Stock: scale label of the number of copies chart moved right together with the chart
+001EAEF2,9c090000,4c0e0000,Magazine Selection In Stock: line under the name of the selected magazine lengthened to match the wider name
+001EAF12,580258110708b400,58025811b70cb400,Magazine Selection In Stock: funds amount widened to match the wider details area
+001EAF3C,8c0a0000,3c0f0000,Magazine Selection In Stock: line under the funds amount lengthened to match it
+001EAFB2,e001880e6f09b400,a302880e7a0db400,"Magazine Selection In Stock: description of the selected magazine widened, so more of it fits on one line"
+001EAFBE,02,00,"Magazine Selection In Stock: description of the selected magazine left-aligned, so it is easier to read"
+001EAFD8,a80c200d3705b400,fc12200d1707b400,"Magazine Selection In Stock: release date of the selected magazine moved right and widened, so a long name does not run into it"
+001EAFFE,d002200d9f06b400,d002200d4f0bb400,"Magazine Selection In Stock: name of the selected magazine widened, so long names fit on one line"
+001EB032,701796006702b400,a41f96006702b400,Magazine Selection In Stock: notes column heading moved right to make room for the wider name column
+001EB06D,e8089600df02b400,980d96000b04b400,Magazine Selection In Stock: Release Date column heading moved right and widened to make room for the wider name column
+001EB0AB,210c96006702b400,fd1196009303b400,Magazine Selection In Stock: purchase price column heading moved right and widened to make room for the wider name column
+001EB0E7,790e96006702b400,811596009303b400,Magazine Selection In Stock: selling price column heading moved right and widened to make room for the wider name column
+001EB125,d11096006702b400,051996006702b400,Magazine Selection In Stock: quantity column heading moved right to make room for the wider name column
+001EB161,5a0087000708b400,5a008700b70cb400,"Magazine Selection In Stock: name column heading widened, so long magazine names fit on one line"
+001EB191,78007800e907ff00,78007800990cff00,"Magazine Selection In Stock: name column heading box widened, so long magazine names fit on one line"
+001EB1C1,70087800b103ff00,200d7800dd04ff00,Magazine Selection In Stock: Release Date column heading box moved right and widened to make room for the wider name column
+001EB1F1,300c78004902ff00,0c1278007503ff00,Magazine Selection In Stock: purchase price column heading box moved right and widened to make room for the wider name column
+001EB221,880e78004902ff00,901578007503ff00,Magazine Selection In Stock: selling price column heading box moved right and widened to make room for the wider name column
+001EB251,e01078004902ff00,141978004902ff00,Magazine Selection In Stock: quantity column heading box moved right to make room for the wider name column
+001EB281,56137800d70aff00,8a1b78003d0eff00,Magazine Selection In Stock: notes column heading box moved right and widened to make room for the wider name column
+001F6704,b00496003f0c2c01,8700870009154a01,"Monthly report: title label uses the whole blue bar, so the title is not cut off"
+001F671A,a42c0200,289a0100,"Monthly report: smaller title font (14.25 to 10.5 pt), so the title fits inside the blue bar"
+001F6811,2e00008003020006004c6162656c310001010700746865207265640002020005b80b000fcf03b4001203001f00ff033400008003010006004c6162656c31000101060077617320696e00020100040000000005d809000fef01b40012020014021f00ff032f00008003000006004c6162656c3100010106004d6f6e74682000020000051806000fcf03b40012010014011f00ff02,2900008003020006004c6162656c310001010200202000020200059411000fcf03b4001203001f00ff033400008003010006004c6162656c31000101060020202020202000020100040000000005c70b000f2b02b40012020014001f00ff033400008003000006004c6162656c310001010b0054686973206d6f6e74683a00020000055406000f5505b40012010014011f00ff02,"Monthly report: last line reads ""This month: Profit"" or ""This month: Loss"" instead of ""Month Profit the red"""
+001FA3FC,0d200000,a72b0000,"Order Books: wider window, so long book names fit on one line"
+001FA42A,1815d011fb047701,4c1dd011fb047701,Order Books: Top 10 Books button moved right to keep it in place in the wider window
+001FA482,a80c300c7f081a04,8412300c7f081a04,"Order Books: price details box moved right, so the wider name and description do not run into it"
+001FA623,b81ad011fb047701,5226d011fb047701,Order Books: Cancel button moved right to keep it in place in the wider window
+001FA651,9015300ce7095703,c41d300ce7095703,Order Books: restock options box moved right to keep it in place in the wider window
+001FA6DB,b81af00ffb047701,5226f00ffb047701,Order Books: Order books button moved right to keep it in place in the wider window
+001FA71C,b41e6801ff005f0a,4e2a6801ff005f0a,Order Books: scrollbar moved right to keep it in place in the wider window
+001FA741,780068010f1e5f0a,78006801a9295f0a,"Order Books: wider list area, so long book names fit on one line"
+001FA76F,c4ffc4ff28237710,c4ffc4ffc22e7710,"Order Books: wider list area, so long book names fit on one line"
+001FA79F,b40078001707b400,b4007800c70bb400,"Order Books: wider name column, so long book names fit on one line"
+001FA7C1,681096003a02b400,9c1896003a02b400,Order Books: quantity column values moved right to make room for the wider name column
+001FA7E6,c0120000,f41a0000,Order Books: line before the notes column moved right to make room for the wider name column
+001FA7F0,c0120000,f41a0000,Order Books: line before the notes column moved right to make room for the wider name column
+001FA810,c0129600d70ab400,211b9600100eb400,Order Books: notes column values moved right and widened to make room for the wider name column
+001FA81C,02,00,"Order Books: notes column left-aligned, so it is easier to read"
+001FA836,68103efe3a02b400,9c183efe3a02b400,Order Books: hidden label above the list moved right with the quantity column
+001FA85B,68100000,9c180000,Order Books: line before the quantity column moved right to make room for the wider name column
+001FA865,68100000,9c180000,Order Books: line before the quantity column moved right to make room for the wider name column
+001FA885,980d9600c102b400,a0149600ed03b400,Order Books: selling price column values moved right and widened to make room for the wider name column
+001FA8D3,881d0000,22290000,Order Books: right edge of the list moved right to match the wider list
+001FA8DD,881d0000,22290000,Order Books: right edge of the list moved right to match the wider list
+001FA8FC,980d0000,a0140000,Order Books: line before the selling price column moved right to make room for the wider name column
+001FA906,980d0000,a0140000,Order Books: line before the selling price column moved right to make room for the wider name column
+001FA926,c80a9600c102b400,a4109600ed03b400,Order Books: purchase price column values moved right and widened to make room for the wider name column
+001FA94B,f8070000,a80c0000,Order Books: line before the Genre column moved right to make room for the wider name column
+001FA955,f8070000,a80c0000,Order Books: line before the Genre column moved right to make room for the wider name column
+001FA97E,881d0000,22290000,Order Books: bottom line of the list lengthened to match the wider list
+001FA9A2,881d0000,22290000,Order Books: top line of the list lengthened to match the wider list
+001FA9C1,c80a0000,a4100000,Order Books: line before the purchase price column moved right to make room for the wider name column
+001FA9CB,c80a0000,a4100000,Order Books: line before the purchase price column moved right to make room for the wider name column
+001FA9EB,f8079600df02b400,a80c96000b04b400,Order Books: Genre column values moved right and widened to make room for the wider name column
+001FAA2E,78007512e709b400,78007512970eb400,"Order Books: label for changing all quantities widened, so its text fits"
+001FAA59,500a0000,000f0000,Order Books: line under the label for changing all quantities lengthened to match it
+001FAA83,78004812e709ff00,78004812970eff00,Order Books: box behind the label for changing all quantities widened to match it
+001FC725,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC739,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC74D,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC761,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC775,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC789,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC79D,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC7B1,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC7C5,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC7D9,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FC7ED,5f0a3912ff008700,0f0f3912ff008700,"Order Books: up arrow button for changing all quantities moved right, after the wider label"
+001FCD04,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD18,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD2C,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD40,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD54,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD68,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD7C,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCD90,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCDA4,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCDB8,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCDCC,5f0ac012ff008700,0f0fc012ff008700,"Order Books: down arrow button for changing all quantities moved right, after the wider label"
+001FCE5B,9006960f6702b400,9006960f1707b400,"Order Books: Stock label widened, so its text fits"
+001FCE81,6009960fef01b400,100e960f1b03b400,"Order Books: stock count of the selected book moved right, after the wider label"
+001FCEAB,400b0000,1c110000,Order Books: line under the stock count of the selected book lengthened to match the wider label
+001FCED5,9006780f6702ff00,9006780f1707ff00,Order Books: box behind the Stock label widened to match it
+001FD033,d11078006702b400,051978006702b400,Order Books: quantity column heading moved right to make room for the wider name column
+001FD066,3d0e78006702b400,451578009303b400,Order Books: selling price column heading moved right and widened to make room for the wider name column
+001FD094,5e0b78006702b400,3a1178009303b400,Order Books: purchase price column heading moved right and widened to make room for the wider name column
+001FD0C8,70087800df02b400,200d78000b04b400,Order Books: Genre column heading moved right and widened to make room for the wider name column
+001FD0FC,701778006702b400,a41f78006702b400,Order Books: notes column heading moved right to make room for the wider name column
+001FD12C,38135a00d70aff00,6c1b5a003d0eff00,Order Books: notes column heading box moved right and widened to make room for the wider name column
+001FD15C,e0105a004902ff00,14195a004902ff00,Order Books: quantity column heading box moved right to make room for the wider name column
+001FD18C,100e5a00c102ff00,18155a00ed03ff00,Order Books: selling price column heading box moved right and widened to make room for the wider name column
+001FD1BC,4f0b5a00b202ff00,2b115a00de03ff00,Order Books: purchase price column heading box moved right and widened to make room for the wider name column
+001FD1EC,70085a00d002ff00,200d5a00fc03ff00,Order Books: Genre column heading box moved right and widened to make room for the wider name column
+001FD220,f00078008f07b400,f00078003f0cb400,"Order Books: name column heading widened, so long book names fit on one line"
+001FD250,78005a00e907ff00,78005a00990cff00,"Order Books: name column heading box widened, so long book names fit on one line"
+001FD276,48031c110708b400,48031c11e30db400,Order Books: funds amount widened to match the wider details area
+001FD2A0,400b0000,1c110000,Order Books: line under the funds amount lengthened to match it
+001FD2C4,300c0000,0c120000,Order Books: line under the description of the selected book lengthened to match it
+001FD2E8,400b0000,1c110000,Order Books: line under the name of the selected book lengthened to match the wider name
+001FD308,5802100e5f0ab400,a302100ea50fb400,"Order Books: description of the selected book widened, so more of it fits on one line"
+001FD314,02,00,"Order Books: description of the selected book left-aligned, so it is easier to read"
+001FD32E,d002a80c7f08b400,d002a80c5b0eb400,"Order Books: name of the selected book widened, so long names fit on one line"
+001FD37E,980d8610b70cb400,a0148610e30db400,Order Books: delivery time message moved right and widened to match the wider window
+001FD39E,b81a0000,52260000,Order Books: line under the delivery time message moved right to match it
+001FD3A8,980d0000,a0140000,Order Books: line under the delivery time message moved right to match it
+0020038A,8d180000,a11d0000,"Magazine Inventory: wider window, so long magazine names fit on one line"
+002003A8,c012e001ff000f0f,d417e001ff000f0f,Magazine Inventory: scrollbar moved right to keep it in place in the wider window
+002003CD,7800e0015712870f,7800e0016b17870f,"Magazine Inventory: wider list area, so long magazine names fit on one line"
+002003FB,88ff0000cf129f15,88ff0000e3179f15,"Magazine Inventory: wider list area, so long magazine names fit on one line"
+0020042F,120c780086018700,2611780086018700,Magazine Inventory: stock level bar moved right to make room for the wider name column
+00200456,08070000,f00a0000,Magazine Inventory: line before the Profit column moved right to make room for the wider name column
+00200460,08070000,f00a0000,Magazine Inventory: line before the Profit column moved right to make room for the wider name column
+0020047F,60090000,740e0000,Magazine Inventory: line before the In stock column moved right to make room for the wider name column
+00200489,60090000,740e0000,Magazine Inventory: line before the In stock column moved right to make room for the wider name column
+002004B4,120c780057038700,2611780057038700,Magazine Inventory: stock level bar moved right to make room for the wider name column
+002004D6,78007800bd06b400,78007800a50ab400,"Magazine Inventory: wider name column, so long magazine names fit on one line"
+002004FB,780f0000,8c140000,Magazine Inventory: line before the Sales column moved right to make room for the wider name column
+00200505,780f0000,8c140000,Magazine Inventory: line before the Sales column moved right to make room for the wider name column
+00200525,8d0978008502b400,a10e78008502b400,Magazine Inventory: In stock column values moved right to make room for the wider name column
+0020054B,080778004902b400,f00a78007503b400,Magazine Inventory: Profit column values moved right and widened to make room for the wider name column
+00200571,f00f78008502b400,041578008502b400,Magazine Inventory: Sales column values moved right to make room for the wider name column
+002005C8,080796008502b400,f00a9600b103b400,Magazine Inventory: Profit column heading moved right and widened to make room for the wider name column
+002005FB,780096009f06b400,78009600870ab400,"Magazine Inventory: name column heading widened, so long magazine names fit on one line"
+00200632,d80996005505b400,ec0e96005505b400,Magazine Inventory: In stock column heading moved right to make room for the wider name column
+00200666,780f96007503b400,8c1496007503b400,Magazine Inventory: Sales column heading moved right to make room for the wider name column
+00200696,780078009f06ff00,78007800870aff00,"Magazine Inventory: name column heading box widened, so long magazine names fit on one line"
+002006C6,260778006702ff00,0e0b78009303ff00,Magazine Inventory: Profit column heading box moved right and widened to make room for the wider name column
+002006F6,9c097800eb05ff00,b00e7800eb05ff00,Magazine Inventory: In stock column heading box moved right to make room for the wider name column
+00200726,960f78005703ff00,aa1478005703ff00,Magazine Inventory: Sales column heading box moved right to make room for the wider name column
+00200ECC,91140000,671b0000,"Books in stock: wider window, so long book names fit on one line"
+00200EEA,c012e001ff00ff0f,9619e001ff00ff0f,Books in stock: scrollbar moved right to keep it in place in the wider window
+00200F0F,7800e00157127710,7800e0012d197710,"Books in stock: wider list area, so long book names fit on one line"
+00200F3D,6aff0000cf12870f,6aff0000e317870f,"Books in stock: wider list area, so long book names fit on one line"
+00200F67,08070000,f00a0000,Books in stock: line before the Profit column moved right to make room for the wider name column
+00200F71,08070000,f00a0000,Books in stock: line before the Profit column moved right to make room for the wider name column
+00200F90,60090000,740e0000,Books in stock: line before the In stock column moved right to make room for the wider name column
+00200F9A,60090000,740e0000,Books in stock: line before the In stock column moved right to make room for the wider name column
+00200FB9,78007800bd06b400,78007800a50ab400,"Books in stock: wider name column, so long book names fit on one line"
+00200FDE,b80b0000,cc100000,Books in stock: line before the Sales column moved right to make room for the wider name column
+00200FE8,b80b0000,cc100000,Books in stock: line before the Sales column moved right to make room for the wider name column
+00201008,d8097800c201b400,ec0e7800c201b400,Books in stock: In stock column values moved right to make room for the wider name column
+0020102E,080778004902b400,f00a78007503b400,Books in stock: Profit column values moved right and widened to make room for the wider name column
+00201054,f40b78000d02b400,081178000d02b400,Books in stock: Sales column values moved right to make room for the wider name column
+00201079,100e0000,24130000,Books in stock: line before the Next shipment column moved right to make room for the wider name column
+00201083,100e0000,24130000,Books in stock: line before the Next shipment column moved right to make room for the wider name column
+002010A4,880e7800ed03b400,9c137800af05b400,Books in stock: Next shipment column values moved right and widened to make room for the wider name column
+002010FF,780096009f06b400,78009600870ab400,"Books in stock: name column heading widened, so long book names fit on one line"
+0020113B,080796006702b400,f00a96009303b400,Books in stock: Profit column heading moved right and widened to make room for the wider name column
+00201179,600996006702b400,740e96006702b400,Books in stock: In stock column heading moved right to make room for the wider name column
+002011B4,b80b96006702b400,cc1096006702b400,Books in stock: Sales column heading moved right to make room for the wider name column
+002011F7,100e9600bf04b400,241396008106b400,Books in stock: Next shipment column heading moved right and widened to make room for the wider name column
+00201229,1f0e7800b004ff00,331378007206ff00,Books in stock: Next shipment column heading box moved right and widened to make room for the wider name column
+00201259,d60b78003a02ff00,ea1078003a02ff00,Books in stock: Sales column heading box moved right to make room for the wider name column
+00201289,6f0978005802ff00,830e78005802ff00,Books in stock: In stock column heading box moved right to make room for the wider name column
+002012B9,080778005802ff00,f00a78008403ff00,Books in stock: Profit column heading box moved right and widened to make room for the wider name column
+002012E9,780078008106ff00,78007800690aff00,"Books in stock: name column heading box widened, so long book names fit on one line"
+00201B31,b004c003ff00b400,ed03c003ff00b400,"Banking, loan 3: day moved, so the date reads 2026-12-22 without gaps"
+00201B3F,01,00,"Banking, loan 3: day left-aligned, so the date reads 2026-12-22 without gaps"
+00201B5F,d002c003ff00b400,fd02c003d200b400,"Banking, loan 3: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201B6D,01,02,"Banking, loan 3: month centred, so the date reads 2026-12-22 without gaps"
+00201B8F,7800c0037701b400,6801c0037701b400,"Banking, loan 3: year moved, so the date reads 2026-12-22 without gaps"
+00201BEB,c003c003ff00b400,c003c0035a00b400,"Banking, loan 3: dash after the month made narrower, so the date reads 2026-12-22 without gaps"
+00201BF9,02,00,"Banking, loan 3: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+00201C19,e001c003ff00b400,df02c0035a00b400,"Banking, loan 3: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201C27,02,00,"Banking, loan 3: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00201C46,b004d002ff00b400,ed03d002ff00b400,"Banking, loan 2: day moved, so the date reads 2026-12-22 without gaps"
+00201C54,01,00,"Banking, loan 2: day left-aligned, so the date reads 2026-12-22 without gaps"
+00201C74,d002d002ff00b400,fd02d002d200b400,"Banking, loan 2: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201C82,01,02,"Banking, loan 2: month centred, so the date reads 2026-12-22 without gaps"
+00201CA4,7800d0027701b400,6801d0027701b400,"Banking, loan 2: year moved, so the date reads 2026-12-22 without gaps"
+00201D00,c003d002ff00b400,c003d0025a00b400,"Banking, loan 2: dash after the month made narrower, so the date reads 2026-12-22 without gaps"
+00201D0E,02,00,"Banking, loan 2: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+00201D2E,e001d002ff00b400,df02d0025a00b400,"Banking, loan 2: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201D3C,02,00,"Banking, loan 2: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00201D5B,b004e001ff00b400,ed03e001ff00b400,"Banking, loan 1: day moved, so the date reads 2026-12-22 without gaps"
+00201D69,01,00,"Banking, loan 1: day left-aligned, so the date reads 2026-12-22 without gaps"
+00201D89,d002e001ff00b400,fd02e001d200b400,"Banking, loan 1: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201D97,01,02,"Banking, loan 1: month centred, so the date reads 2026-12-22 without gaps"
+00201DB9,7800e0017701b400,6801e0017701b400,"Banking, loan 1: year moved, so the date reads 2026-12-22 without gaps"
+00201E15,c003e001ff00b400,c003e0015a00b400,"Banking, loan 1: dash after the month made narrower, so the date reads 2026-12-22 without gaps"
+00201E23,02,00,"Banking, loan 1: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+00201E43,e001e001ff00b400,df02e0015a00b400,"Banking, loan 1: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+00201E51,02,00,"Banking, loan 1: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00204B50,f807a005ff00b400,5f0aa0055a00b400,"Loans: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+00204B5C,02,00,"Loans: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00204B7B,d809a005ff00b400,400ba0055a00b400,"Loans: dash after the month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00204B87,02,00,"Loans: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+00204BA6,b80ba005ff00b400,e40ca0053c00b400,"Loans: text after the day moved and made narrower, so the date reads 2026-12-22 without gaps"
+00204BB2,02,00,"Loans: text after the day left-aligned, so the date reads 2026-12-22 without gaps"
+00204BD4,9006a0057701b400,e808a0057701b400,"Loans: year moved, so the date reads 2026-12-22 without gaps"
+00204C00,e808a005ff00b400,7d0aa005d200b400,"Loans: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00204C0C,01,02,"Loans: month centred, so the date reads 2026-12-22 without gaps"
+00204C2B,c80aa005ff00b400,6d0ba005ff00b400,"Loans: day moved, so the date reads 2026-12-22 without gaps"
+00204C37,01,00,"Loans: day left-aligned, so the date reads 2026-12-22 without gaps"
+002056CC,b0044803ff00b400,fd024803ff00b400,"Outstanding debts: day moved, so the date reads 2026-12-22 without gaps"
+002056D8,01,00,"Outstanding debts: day left-aligned, so the date reads 2026-12-22 without gaps"
+002056F8,d0024803ff00b400,0d024803d200b400,"Outstanding debts: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00205704,01,02,"Outstanding debts: month centred, so the date reads 2026-12-22 without gaps"
+00205726,780048037701b400,780048037701b400,"Outstanding debts: year stays where it was, the rest of the date is lined up with it"
+0020575A,a0054803bf04b400,b0044803bf04b400,"Outstanding debts: text after the day moved, so the date reads 2026-12-22 without gaps"
+00205783,c0034803ff00b400,d00248035a00b400,"Outstanding debts: dash after the month moved and made narrower, so the date reads 2026-12-22 without gaps"
+0020578F,02,00,"Outstanding debts: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+002057AE,e0014803ff00b400,ef0148035a00b400,"Outstanding debts: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+002057BA,02,00,"Outstanding debts: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+00224AD4,1a045802ff00b400,fd025802ff00b400,"Store Info: day moved, so the date reads 2026-12-22 without gaps"
+00224AE0,01,00,"Store Info: day left-aligned, so the date reads 2026-12-22 without gaps"
+00224B00,76025802ff00b400,0d025802d200b400,"Store Info: month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00224B0C,01,02,"Store Info: month centred, so the date reads 2026-12-22 without gaps"
+00224B2E,780058027701b400,780058027701b400,"Store Info: year stays where it was, the rest of the date is lined up with it"
+00224B86,66035802ff00b400,d00258025a00b400,"Store Info: dash after the month moved and made narrower, so the date reads 2026-12-22 without gaps"
+00224B92,02,00,"Store Info: dash after the month left-aligned, so the date reads 2026-12-22 without gaps"
+00224BB2,e0015802ff00b400,ef0158025a00b400,"Store Info: dash after the year moved and made narrower, so the date reads 2026-12-22 without gaps"
+00224BBE,02,00,"Store Info: dash after the year left-aligned, so the date reads 2026-12-22 without gaps"
+0022B8CA,7800a005cf03b400,3c00a005c003b400,"Book Biz News: ""Top Mags"" label moved left and made narrower, so it does not overlap the icon next to it"
+0022BA93,7800b004cf03b400,3c00b004c003b400,"Book Biz News: ""Top Books"" label moved left and made narrower, so it does not overlap the icon next to it"
+0022D69E,a80c0000d9080000,841200004f0b0000,"Top News article: bigger window, so the whole article fits"
+0022D6C1,7800e001c70b9f06,7800e001a3111509,"Top News article: bigger text box, so the whole article fits"
+0022D6E3,3c003c00d70aeb05,3c003c00b3106108,"Top News article: bigger text area, so the whole article fits"
+0022D729,78009600c70bb400,78009600a311b400,Top News article: title widened to match the bigger window
+0022D759,78007800c70bff00,78007800a311ff00,Top News article: title bar widened to match the bigger window
+0022DE0F,a80c0000d9080000,841200004f0b0000,"Monthly Update article: bigger window, so the whole article fits"
+0022DE32,7800e001c70b9f06,7800e001a3111509,"Monthly Update article: bigger text box, so the whole article fits"
+0022DE54,3c003c00d70aeb05,3c003c00b3106108,"Monthly Update article: bigger text area, so the whole article fits"
+0022DE9C,f0009600d70ab400,f0009600b310b400,Monthly Update article: title widened to match the bigger window
+0022DECC,78007800c70bff00,78007800a311ff00,Monthly Update article: title bar widened to match the bigger window
+0022E588,a80c0000d9080000,841200004f0b0000,"Recent Industry News article: bigger window, so the whole article fits"
+0022E5AB,7800e001c70b9f06,7800e001a3111509,"Recent Industry News article: bigger text box, so the whole article fits"
+0022E5CD,3c003c00d70aeb05,3c003c00b3106108,"Recent Industry News article: bigger text area, so the whole article fits"
+0022E61B,f0009600d70ab400,f0009600b310b400,Recent Industry News article: title widened to match the bigger window
+0022E64B,78007800c70bff00,78007800a311ff00,Recent Industry News article: title bar widened to match the bigger window
+002362B3,00000807f708b400,7800360634081c02,"Customer complaint: advice text is on two lines, so it does not go under the Close button"
+00236323,f00096004f0bb400,f00087004f0be100,"Customer complaint: taller title label, so the bottoms of letters like g are not cut off"
